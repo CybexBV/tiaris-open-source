@@ -1,0 +1,1735 @@
+{
+  "releases": [
+    {
+      "kind": "manage",
+      "revision": "3d1f9e4b2aa248aca1f5fab60a3632bc3d28c6d7",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.1.108"
+    },
+    {
+      "kind": "manage",
+      "revision": "f76bef304027c57bd0a3a61585816214a40f0bf7",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.1.117"
+    },
+    {
+      "kind": "manage",
+      "revision": "e3acf2fe4a084e0dd159b7417ad2be7747974e30",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.1.118"
+    },
+    {
+      "kind": "manage",
+      "revision": "265f005110b1aa88a081a4bcedfab36c5fb5eae9",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.1.122"
+    },
+    {
+      "kind": "manage",
+      "revision": "d3cff0845acaa3ae6550469727362e716dd5c3e7",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.1.125"
+    },
+    {
+      "kind": "manage",
+      "revision": "4a59c1ece669ae1609c54fbabd07ccfd16b013d7",
+      "snapshot": "aac81e41c83cc14aafe3292a7d7154a9ad4ab2a839fc25cca577f06559546713",
+      "version": "0.1.201"
+    },
+    {
+      "kind": "manage",
+      "revision": "ee4702eeea9cde5ee18fee0f4462c9b80b51510b",
+      "snapshot": "aac81e41c83cc14aafe3292a7d7154a9ad4ab2a839fc25cca577f06559546713",
+      "version": "0.1.202"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.62",
+      "revision": "a5a78e345d417745199ced380d550d8fa9a94d7c",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.216",
+      "workstationRuntime": "1.0.111"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.62",
+      "revision": "932be5d85788cefaf5ce82ad28ff9932ac25a9d6",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.217",
+      "workstationRuntime": "1.0.111"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.62",
+      "revision": "6dd8a16da3ba0d06effb07bcc90a384d3ddd251f",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.218",
+      "workstationRuntime": "1.0.111"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.62",
+      "revision": "b7051b7a4e42f34622575dd5dcfebae25c9fe276",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.220",
+      "workstationRuntime": "1.0.111"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.63",
+      "revision": "f624d16ef7178e10de051a96e1acaad48eff554d",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.225",
+      "workstationRuntime": "1.0.112"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.66",
+      "revision": "62e655242d2dd47b9e5df6090b04186126a12335",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.230",
+      "workstationRuntime": "1.0.113"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.68",
+      "revision": "16581044e65ec845bd8aa3f7238c8cb6e249b6ee",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.244",
+      "workstationRuntime": "1.0.115"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.70",
+      "revision": "e7dda8cbf93e0e806ecbecb80b93365381948146",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.247",
+      "workstationRuntime": "1.0.116"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.70",
+      "revision": "5bb1ea566576ef65eb5bd48ae20ea673902e00c8",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.248",
+      "workstationRuntime": "1.0.116"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.73",
+      "revision": "9fdb326f3444afd28190cdcacadbc52357e35787",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.264",
+      "workstationRuntime": "1.0.122"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.78",
+      "revision": "d401ccd7a45d6de012ced3a4b8d3d27be85c3f52",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.271",
+      "workstationRuntime": "1.0.123"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.78",
+      "revision": "63fe38d2b0da7b9d1f3d9bbae21959597ca551b0",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.272",
+      "workstationRuntime": "1.0.123"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.78",
+      "revision": "3278a572f162f9866d53fede7a6b629fcc6f02e2",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.274",
+      "workstationRuntime": "1.0.123"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.80",
+      "revision": "3875f0760ea7cedbc3a46e1a6362a68ebba73f51",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.275",
+      "workstationRuntime": "1.0.124"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.80",
+      "revision": "cf829acc572edc7d0b882e79c1984ce89e91d618",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.277",
+      "workstationRuntime": "1.0.124"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.80",
+      "revision": "355b018fd6646f20c554cf6c4e183ab61356631a",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.1.280",
+      "workstationRuntime": "1.0.124"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.81",
+      "revision": "ec2951c5d92c4db68db5e518417465efd1cd7815",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.1.281",
+      "workstationRuntime": "1.0.125"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.83",
+      "revision": "a9d6cb32ebc283497e9057ab807e8163c4e2c680",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.1.284",
+      "workstationRuntime": "1.0.127"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.85",
+      "revision": "e13d359d3b699f03abe01d3a51f8ebee78ba4883",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.1.285",
+      "workstationRuntime": "1.0.128"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.87",
+      "revision": "7af184ea0ff3d1b9a289045e5ff751e2d150cf06",
+      "snapshot": "e4656ee39b3aa2d7f794a5c2462044d1bb84c4d2d269e8fedb7c10ab0b9a00c5",
+      "version": "0.1.289",
+      "workstationRuntime": "1.0.131"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.91",
+      "revision": "9bde007a17ec645713b2e32235bb2ae73c74d316",
+      "snapshot": "e4656ee39b3aa2d7f794a5c2462044d1bb84c4d2d269e8fedb7c10ab0b9a00c5",
+      "version": "0.1.298",
+      "workstationRuntime": "1.0.132"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.96",
+      "revision": "ce49d16aaa77dc41d23ac5e8c4615414d3f1ee8e",
+      "snapshot": "a9fc35ed41a8cbb8100736563db7fb011fad00f01d8b118fe5e34782fc1cf3fb",
+      "version": "0.1.311",
+      "workstationRuntime": "1.0.140"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.99",
+      "revision": "70eec7d2a2cc47f079e901a83389251ee0353630",
+      "snapshot": "a9fc35ed41a8cbb8100736563db7fb011fad00f01d8b118fe5e34782fc1cf3fb",
+      "version": "0.1.312",
+      "workstationRuntime": "1.0.142"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.121",
+      "revision": "480ab52aa7a748f3eda29fb616a8582f1e9d18ab",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.381",
+      "workstationRuntime": "1.0.161"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.133",
+      "revision": "9d85d1fc0f6ad071eac9d0bab40ac881ae1252cb",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.428",
+      "workstationRuntime": "1.0.172"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.137",
+      "revision": "ed640ded74ae5f847c4855f7035abe0af4c12a79",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.443",
+      "workstationRuntime": "1.0.175"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.138",
+      "revision": "5057a3fac0167caadc7f6be4ff428dd5adcd9806",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.449",
+      "workstationRuntime": "1.0.176"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.138",
+      "revision": "cae60768708a0fcff187711e77448ec091db0832",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.452",
+      "workstationRuntime": "1.0.176"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.140",
+      "revision": "353cea7f4c7eac9aa6222e69f00fba7565bea0e8",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.464",
+      "workstationRuntime": "1.0.178"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.140",
+      "revision": "51bc4de856ae35f3f0315b2ff0a45b7a39d7b912",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.470",
+      "workstationRuntime": "1.0.178"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.140",
+      "revision": "9bd7aaccab6af384ef41757d54b91cf3ab8b01b1",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.471",
+      "workstationRuntime": "1.0.178"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.142",
+      "revision": "987213b827441e373f0d4731a1dc9ffae614f36d",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.474",
+      "workstationRuntime": "1.0.179"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.143",
+      "revision": "1fc67c0f46bd147de57cc0778a99143ca8edadf8",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.477",
+      "workstationRuntime": "1.0.181"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.145",
+      "revision": "dd2c025b00cb51c83a1426a582f12bceaaa017e0",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.483",
+      "workstationRuntime": "1.0.184"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.146",
+      "revision": "817dbd09e6209607dbe83ed12e55780147e00a55",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.484",
+      "workstationRuntime": "1.0.185"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.146",
+      "revision": "c401c262d597ba78813ba95b0d46bfe4289e4f37",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.486",
+      "workstationRuntime": "1.0.185"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.146",
+      "revision": "5b2a199125f3dec60df57ede80f72fa5924cc249",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.487",
+      "workstationRuntime": "1.0.185"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.147",
+      "revision": "723aa68e874a33ec0079beacb3dfb277a3c741fd",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.1.489",
+      "workstationRuntime": "1.0.186"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.148",
+      "revision": "cc26916c58c79a657ac21397c70fc82505e48333",
+      "snapshot": "9660019b9b2c6225a92b9fe54596d6bce0edbe8ea2013b9a4e659a248633c5ea",
+      "version": "0.1.493",
+      "workstationRuntime": "1.0.188"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.150",
+      "revision": "765e5e7121e1f5403c849b4df9b8061ee33af90d",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.496",
+      "workstationRuntime": "1.0.190"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.152",
+      "revision": "d1ce60cda421fd423e08e73747a933ecb2ce9e32",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.497",
+      "workstationRuntime": "1.0.191"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.154",
+      "revision": "6b9d0077f3b87a7ae5aef8ed0fc3340de867e9c7",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.499",
+      "workstationRuntime": "1.0.193"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.156",
+      "revision": "1b42c80a154b9b91191221cf670fb63f5d7da783",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.500",
+      "workstationRuntime": "1.0.194"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.157",
+      "revision": "9bbbc4373647810834d2f474192b9a6cf8ff54be",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.501",
+      "workstationRuntime": "1.0.195"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.157",
+      "revision": "3b92531a501dd38db764de28bb9327931084525e",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.502",
+      "workstationRuntime": "1.0.195"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.157",
+      "revision": "8930faa96084a8eb1ef2f2e43aa65a7fb3660b68",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.1.507",
+      "workstationRuntime": "1.0.195"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.173",
+      "revision": "d495adfa32b9d4f638d2a7f89332591ffb1c99c6",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.1.513",
+      "workstationRuntime": "1.0.206"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.176",
+      "revision": "cdb2cdaeee813a8c46a97bf9dbca79f684480f67",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.514",
+      "workstationRuntime": "1.0.207"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.177",
+      "revision": "d04179917f16658fbc06228172b7a1ebac5437bf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.515",
+      "workstationRuntime": "1.0.208"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.178",
+      "revision": "5de26de97f715a6563752716e96355fa3c612bdf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.516",
+      "workstationRuntime": "1.0.209"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.178",
+      "revision": "2d464e74e90b45208d6650bb719a343e1784496a",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.517",
+      "workstationRuntime": "1.0.209"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.181",
+      "revision": "39dc767d091efedc9e3397da7138a5cfd5026114",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.519",
+      "workstationRuntime": "1.0.211"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.182",
+      "revision": "1e88f7008d85fbb2474581bed5ab9376b343b78d",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.520",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.182",
+      "revision": "584ab6bb8eef598bcaf00c96035c88ce9779d423",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.521",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.182",
+      "revision": "bd73013f901f19644a28b1520419907161456d80",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.522",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.182",
+      "revision": "fbe0f7e31e9050dfe1689960acdfc7f25405c2df",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.523",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.184",
+      "revision": "ff5d10e7a51d3eedd28c36c8a9e51d4353f1aa1c",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.524",
+      "workstationRuntime": "1.0.214"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.186",
+      "revision": "2aea82f6a2ce345a5a2b50fea4453a95e5b821cf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.1.525",
+      "workstationRuntime": "1.0.216"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.189",
+      "revision": "3fcce78eec7e228c33b850ceb55919a97421a7cb",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.526",
+      "workstationRuntime": "1.0.219"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.193",
+      "revision": "a5bce2f2e1ab0d28ffb11a5f391e76ac82341228",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.527",
+      "workstationRuntime": "1.0.222"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.195",
+      "revision": "ad0199ef255316a996c52a3f85b5c5c51ea0a40e",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.528",
+      "workstationRuntime": "1.0.223"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.196",
+      "revision": "c9d10c25b1c3f7a9624a83836e1c0b8b4e416f28",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.529",
+      "workstationRuntime": "1.0.224"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.196",
+      "revision": "e22e1de52157319c2a891f734c15d56e21b19487",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.530",
+      "workstationRuntime": "1.0.224"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.197",
+      "revision": "e13461c7714a3f5aab473e7456db012a726da59b",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.532",
+      "workstationRuntime": "1.0.225"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.198",
+      "revision": "b1b488ccf5c2f619189402f903b2157720235527",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.1.534",
+      "workstationRuntime": "1.0.226"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.199",
+      "revision": "ecf195b59a4cf976b58eac65f7144e1ae1081968",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.1.535",
+      "workstationRuntime": "1.0.227"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.200",
+      "revision": "eb3320eed88977d1c21b9d4065da7b61aa28daa0",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.1.536",
+      "workstationRuntime": "1.0.228"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.201",
+      "revision": "54b4f687ef3783ef3ba7602c0aa19f61e696dccc",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.1.537",
+      "workstationRuntime": "1.0.229"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.202",
+      "revision": "4127cecd01da026be3a748e455a3c1558d57e1a2",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.1.538",
+      "workstationRuntime": "1.0.230"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.203",
+      "revision": "a509b6d0f83ef700f5547f46700700aac4b6d7c2",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.1.539",
+      "workstationRuntime": "1.0.230"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.204",
+      "revision": "eaea3a6e185ea4a27648edaacbb445d6fc25b377",
+      "snapshot": "ff549a0f1a951ebc91f2b2ca0af6ce4839b8209759aa062aff5ec5e3b4151e3a",
+      "version": "0.1.540",
+      "workstationRuntime": "1.0.231"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.205",
+      "revision": "e559dd0ec9fdc51ae361703d3e368b85563b7f9a",
+      "snapshot": "c6536f66fc1680295ffedb464673e644f11e7dedc021d9b239a9cda581f34489",
+      "version": "0.1.541",
+      "workstationRuntime": "1.0.232"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.213",
+      "revision": "30d5240c2eaabb95db158584f2530cd51ee652c7",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.1.543",
+      "workstationRuntime": "1.0.239"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.215",
+      "revision": "e7cc46906c15f40fc74b417fc597f7b6e5eeba49",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.1.544",
+      "workstationRuntime": "1.0.240"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.216",
+      "revision": "7854ab8e273ab1e552471e0059175c23734e93c2",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.1.545",
+      "workstationRuntime": "1.0.241"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.216",
+      "revision": "a247b1ab0fd008d28c157491153e3a1b946632a9",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.1.546",
+      "workstationRuntime": "1.0.241"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.217",
+      "revision": "605965917825f6ace8b79c1e92f7e2450d58b2d0",
+      "snapshot": "7f2d9de8e15973251e1a65976e26b4a496f7e1cd8eb53c6528a4e17fc07d37e1",
+      "version": "0.1.549",
+      "workstationRuntime": "1.0.242"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.218",
+      "revision": "0c5c21a049598e317a3f7914a6f7d47bedaf4078",
+      "snapshot": "1d82069eaec99c7a0067e5f9ffae2d19532916083c495b4241bafa7cccbfee56",
+      "version": "0.1.551",
+      "workstationRuntime": "1.0.243"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.218",
+      "revision": "ebff7b51a1445cd1b0e4565e7d26092bc386c01e",
+      "snapshot": "1d82069eaec99c7a0067e5f9ffae2d19532916083c495b4241bafa7cccbfee56",
+      "version": "0.1.553",
+      "workstationRuntime": "1.0.243"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.220",
+      "revision": "b3302a70481a3bf4238a6cb45ea81b46a7fe8a46",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.554",
+      "workstationRuntime": "1.0.244"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.220",
+      "revision": "e5ff46c4681978d39cda69b434ff0facfa3b531f",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.555",
+      "workstationRuntime": "1.0.244"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.221",
+      "revision": "373c0ac9bd0ce888520f048b3edef1cd74343727",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.556",
+      "workstationRuntime": "1.0.245"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.222",
+      "revision": "c891668c685afafdb50a7ca84aee0e7798204dc9",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.557",
+      "workstationRuntime": "1.0.246"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.224",
+      "revision": "21b23639c41843d3eb73577a3cc2516e149ea960",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.558",
+      "workstationRuntime": "1.0.248"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.224",
+      "revision": "db9f9675e280fea77a704ff2ee8cb25c8f301cd1",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.559",
+      "workstationRuntime": "1.0.248"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.225",
+      "revision": "bb7e045da707c3ff745165f19c38e6e83460d22c",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.561",
+      "workstationRuntime": "1.0.249"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.225",
+      "revision": "512aafad7b817d584696e1f6ee1d209cde1b2043",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.562",
+      "workstationRuntime": "1.0.249"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.225",
+      "revision": "07c2d73156f0599713d78cb207439fb69f6965c6",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.563",
+      "workstationRuntime": "1.0.249"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.226",
+      "revision": "a8060a7cb4e70fdd72a5651a849dc083c7d9e67a",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.565",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.226",
+      "revision": "73f29c06d889a58196bd5a0e5065f574607b276d",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.567",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.226",
+      "revision": "8df945eba3948c9ca8f0dbd00f41ccbfde022cfe",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.568",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "manage",
+      "nest": "0.2.226",
+      "revision": "680d8fcdfbe8c622960d7cd7021c108288a4c1cb",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.569",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "nest",
+      "revision": "25cda060a8af974bf706ece984d3f40193ecf8ce",
+      "snapshot": "5fe0648d52df895f13fdbe692a4f3d9c08bdc5f4b2dcca5815131cbf3331ec14",
+      "version": "0.1.2",
+      "workstationRuntime": "1.0.11"
+    },
+    {
+      "kind": "nest",
+      "revision": "f9234cbfff592bacd34bcaa8e39137c35e2d08e7",
+      "snapshot": "70f6759345096e56564157e5395988ed028dd2c6f3a9bce002480b027fd47d9c",
+      "version": "0.2.1-dev.4",
+      "workstationRuntime": "1.0.15"
+    },
+    {
+      "kind": "nest",
+      "revision": "389aaafbb4444a0b48d13e79686eedf2e8e33c49",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.11",
+      "workstationRuntime": "1.0.69"
+    },
+    {
+      "kind": "nest",
+      "revision": "52baf4627e56ac573fb57b497ad3d5114236c9bd",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.121",
+      "workstationRuntime": "1.0.161"
+    },
+    {
+      "kind": "nest",
+      "revision": "c3d66750fbb005bfa783441d5a9ea284023b874a",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.133",
+      "workstationRuntime": "1.0.172"
+    },
+    {
+      "kind": "nest",
+      "revision": "ed640ded74ae5f847c4855f7035abe0af4c12a79",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.137",
+      "workstationRuntime": "1.0.175"
+    },
+    {
+      "kind": "nest",
+      "revision": "5057a3fac0167caadc7f6be4ff428dd5adcd9806",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.138",
+      "workstationRuntime": "1.0.176"
+    },
+    {
+      "kind": "nest",
+      "revision": "353cea7f4c7eac9aa6222e69f00fba7565bea0e8",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.140",
+      "workstationRuntime": "1.0.178"
+    },
+    {
+      "kind": "nest",
+      "revision": "987213b827441e373f0d4731a1dc9ffae614f36d",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.142",
+      "workstationRuntime": "1.0.179"
+    },
+    {
+      "kind": "nest",
+      "revision": "1fc67c0f46bd147de57cc0778a99143ca8edadf8",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.143",
+      "workstationRuntime": "1.0.181"
+    },
+    {
+      "kind": "nest",
+      "revision": "f8e16c02510c8ef561db5cfa2efcb88e72d976d9",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.144-dev.1",
+      "workstationRuntime": "1.0.182"
+    },
+    {
+      "kind": "nest",
+      "revision": "dd2c025b00cb51c83a1426a582f12bceaaa017e0",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.145",
+      "workstationRuntime": "1.0.184"
+    },
+    {
+      "kind": "nest",
+      "revision": "d84e6c71fca3c7b8dd20b6696c31391010ec1330",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.145-dev.1",
+      "workstationRuntime": "1.0.184"
+    },
+    {
+      "kind": "nest",
+      "revision": "817dbd09e6209607dbe83ed12e55780147e00a55",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.146",
+      "workstationRuntime": "1.0.185"
+    },
+    {
+      "kind": "nest",
+      "revision": "723aa68e874a33ec0079beacb3dfb277a3c741fd",
+      "snapshot": "6a9e7110bf9429e95b121ebeaadd7f906fc58e030a34817f2fa77e68ea9b699f",
+      "version": "0.2.147",
+      "workstationRuntime": "1.0.186"
+    },
+    {
+      "kind": "nest",
+      "revision": "cc26916c58c79a657ac21397c70fc82505e48333",
+      "snapshot": "9660019b9b2c6225a92b9fe54596d6bce0edbe8ea2013b9a4e659a248633c5ea",
+      "version": "0.2.148",
+      "workstationRuntime": "1.0.188"
+    },
+    {
+      "kind": "nest",
+      "revision": "948f3fd354f4e7d95b3addce8c0412b3fc9cc92a",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.149-dev.1",
+      "workstationRuntime": "1.0.189"
+    },
+    {
+      "kind": "nest",
+      "revision": "765e5e7121e1f5403c849b4df9b8061ee33af90d",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.150",
+      "workstationRuntime": "1.0.190"
+    },
+    {
+      "kind": "nest",
+      "revision": "d1ce60cda421fd423e08e73747a933ecb2ce9e32",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.152",
+      "workstationRuntime": "1.0.191"
+    },
+    {
+      "kind": "nest",
+      "revision": "1e5584147e06f31eb1b4121b67550c935a54a558",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.153",
+      "workstationRuntime": "1.0.192"
+    },
+    {
+      "kind": "nest",
+      "revision": "6b9d0077f3b87a7ae5aef8ed0fc3340de867e9c7",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.154",
+      "workstationRuntime": "1.0.193"
+    },
+    {
+      "kind": "nest",
+      "revision": "1b42c80a154b9b91191221cf670fb63f5d7da783",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.156",
+      "workstationRuntime": "1.0.194"
+    },
+    {
+      "kind": "nest",
+      "revision": "9bbbc4373647810834d2f474192b9a6cf8ff54be",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.157",
+      "workstationRuntime": "1.0.195"
+    },
+    {
+      "kind": "nest",
+      "revision": "42c1b14db1943b63dde9a17729619a37f6e5f9d4",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.158-dev.1",
+      "workstationRuntime": "1.0.196"
+    },
+    {
+      "kind": "nest",
+      "revision": "42c1b14db1943b63dde9a17729619a37f6e5f9d4",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.159-dev.1",
+      "workstationRuntime": "1.0.196"
+    },
+    {
+      "kind": "nest",
+      "revision": "bc6e7c1834a52da07f052ebbbdd2e6b32f845df4",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.160-dev.1",
+      "workstationRuntime": "1.0.197"
+    },
+    {
+      "kind": "nest",
+      "revision": "0a94994707af438072500f30dc8befb539c37bea",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.161-dev.1",
+      "workstationRuntime": "1.0.197"
+    },
+    {
+      "kind": "nest",
+      "revision": "6f45e169de2819415668d09590b64216c2956d40",
+      "snapshot": "31eee5f6046662e12210b8d26e1e1431c76455a8f161616de5230ed93631cf5e",
+      "version": "0.2.162-dev.1",
+      "workstationRuntime": "1.0.198"
+    },
+    {
+      "kind": "nest",
+      "revision": "4c0762fb8b35427912bda76cd7148010377aa117",
+      "snapshot": "d1c7701183a4739de3c66360119512a7dc8ca3252195f8e470aaf21a7d944c89",
+      "version": "0.2.163-dev.2",
+      "workstationRuntime": "1.0.199"
+    },
+    {
+      "kind": "nest",
+      "revision": "11b97e938f0c2516fc9f8c5d413880adf3da7cb6",
+      "snapshot": "58a5b1115602762ef0bd60f913a3b3f9a3657ce7ba2bb226a33fd97808636b2f",
+      "version": "0.2.164-dev.1",
+      "workstationRuntime": "1.0.200"
+    },
+    {
+      "kind": "nest",
+      "revision": "249b2c486c580ac1df8c79f7c011be376d560762",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.165-dev.1",
+      "workstationRuntime": "1.0.201"
+    },
+    {
+      "kind": "nest",
+      "revision": "8691627d1413eca29966101f93e469b513d38944",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.166-dev.1",
+      "workstationRuntime": "1.0.202"
+    },
+    {
+      "kind": "nest",
+      "revision": "95b46691ce7091587fca67b325ac58fceee445a8",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.167-dev.1",
+      "workstationRuntime": "1.0.203"
+    },
+    {
+      "kind": "nest",
+      "revision": "597a400a0f46462ed6599247454b02d22b596a2d",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.168-dev.1",
+      "workstationRuntime": "1.0.204"
+    },
+    {
+      "kind": "nest",
+      "revision": "da5ab0c83c256056c1d0e11c42d061f9aaf3dd29",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.170",
+      "workstationRuntime": "1.0.205"
+    },
+    {
+      "kind": "nest",
+      "revision": "4a446e5b848fd4693a003e286c1b28b1bb8efae6",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.171",
+      "workstationRuntime": "1.0.205"
+    },
+    {
+      "kind": "nest",
+      "revision": "07e7d6e8d77fdc58c8e10e16da12acc56837431b",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.172",
+      "workstationRuntime": "1.0.205"
+    },
+    {
+      "kind": "nest",
+      "revision": "d495adfa32b9d4f638d2a7f89332591ffb1c99c6",
+      "snapshot": "5a3cd95b788a387fd0d7e9d970e114616a7a08702c22cd49a1a823854806535e",
+      "version": "0.2.173",
+      "workstationRuntime": "1.0.206"
+    },
+    {
+      "kind": "nest",
+      "revision": "11bcd50bcbbf59067b3c3234311abbc991829677",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.174-dev.1",
+      "workstationRuntime": "1.0.207"
+    },
+    {
+      "kind": "nest",
+      "revision": "cdb2cdaeee813a8c46a97bf9dbca79f684480f67",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.176",
+      "workstationRuntime": "1.0.207"
+    },
+    {
+      "kind": "nest",
+      "revision": "d04179917f16658fbc06228172b7a1ebac5437bf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.177",
+      "workstationRuntime": "1.0.208"
+    },
+    {
+      "kind": "nest",
+      "revision": "5de26de97f715a6563752716e96355fa3c612bdf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.178",
+      "workstationRuntime": "1.0.209"
+    },
+    {
+      "kind": "nest",
+      "revision": "5de26de97f715a6563752716e96355fa3c612bdf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.178-dev.1",
+      "workstationRuntime": "1.0.209"
+    },
+    {
+      "kind": "nest",
+      "revision": "8c58b6c543d158d8068cc7d7a993073e31a9001d",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.179-dev.1",
+      "workstationRuntime": "1.0.210"
+    },
+    {
+      "kind": "nest",
+      "revision": "39dc767d091efedc9e3397da7138a5cfd5026114",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.181",
+      "workstationRuntime": "1.0.211"
+    },
+    {
+      "kind": "nest",
+      "revision": "1e88f7008d85fbb2474581bed5ab9376b343b78d",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.182",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "nest",
+      "revision": "a9b81bea3aba2c3a942a8279b7251f3fb94d2b92",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.182-dev.1",
+      "workstationRuntime": "1.0.212"
+    },
+    {
+      "kind": "nest",
+      "revision": "157fe84ae8952d7aef24bd9ab74b4f3cfdb9ff3e",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.183-dev.1",
+      "workstationRuntime": "1.0.213"
+    },
+    {
+      "kind": "nest",
+      "revision": "157fe84ae8952d7aef24bd9ab74b4f3cfdb9ff3e",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.183-dev.2",
+      "workstationRuntime": "1.0.213"
+    },
+    {
+      "kind": "nest",
+      "revision": "ff5d10e7a51d3eedd28c36c8a9e51d4353f1aa1c",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.184",
+      "workstationRuntime": "1.0.214"
+    },
+    {
+      "kind": "nest",
+      "revision": "ff5d10e7a51d3eedd28c36c8a9e51d4353f1aa1c",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.184-dev.1",
+      "workstationRuntime": "1.0.214"
+    },
+    {
+      "kind": "nest",
+      "revision": "ff5d10e7a51d3eedd28c36c8a9e51d4353f1aa1c",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.184-dev.2",
+      "workstationRuntime": "1.0.214"
+    },
+    {
+      "kind": "nest",
+      "revision": "18e4a7669de8093d922bbf6b8f7efade75033c99",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.185-dev.1",
+      "workstationRuntime": "1.0.215"
+    },
+    {
+      "kind": "nest",
+      "revision": "2aea82f6a2ce345a5a2b50fea4453a95e5b821cf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.186",
+      "workstationRuntime": "1.0.216"
+    },
+    {
+      "kind": "nest",
+      "revision": "2aea82f6a2ce345a5a2b50fea4453a95e5b821cf",
+      "snapshot": "9712cb9b312809df4131daaa5a2fb43728683474ca1dbf7330002e6bfa3a0483",
+      "version": "0.2.186-dev.1",
+      "workstationRuntime": "1.0.216"
+    },
+    {
+      "kind": "nest",
+      "revision": "f087c5796c5fdfdfecdb9598cfc299e48b8f1b5a",
+      "snapshot": "568b16f7406e9d9613acfd9ec5dea29529378644bd09f52868ed6d22499092e5",
+      "version": "0.2.187-dev.1",
+      "workstationRuntime": "1.0.217"
+    },
+    {
+      "kind": "nest",
+      "revision": "973a1cbc8722b3efed09caaabc8a94dda2ff1b0f",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.188-dev.1",
+      "workstationRuntime": "1.0.218"
+    },
+    {
+      "kind": "nest",
+      "revision": "3fcce78eec7e228c33b850ceb55919a97421a7cb",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.189",
+      "workstationRuntime": "1.0.219"
+    },
+    {
+      "kind": "nest",
+      "revision": "0580a3b7c82708a8803a89cefce700afe270a1ba",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.189-dev.1",
+      "workstationRuntime": "1.0.219"
+    },
+    {
+      "kind": "nest",
+      "revision": "5f7aeb5a650656d0ea7a62dd0c7c575c8e2088b1",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.190-dev.1",
+      "workstationRuntime": "1.0.220"
+    },
+    {
+      "kind": "nest",
+      "revision": "563aa4be4f038c073de941283e1263e0505320af",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.191-dev.1",
+      "workstationRuntime": "1.0.221"
+    },
+    {
+      "kind": "nest",
+      "revision": "a5bce2f2e1ab0d28ffb11a5f391e76ac82341228",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.193",
+      "workstationRuntime": "1.0.222"
+    },
+    {
+      "kind": "nest",
+      "revision": "df430bf43d814ecf553874aa70d300f460a4a67a",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.194-dev.1",
+      "workstationRuntime": "1.0.222"
+    },
+    {
+      "kind": "nest",
+      "revision": "ad0199ef255316a996c52a3f85b5c5c51ea0a40e",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.195",
+      "workstationRuntime": "1.0.223"
+    },
+    {
+      "kind": "nest",
+      "revision": "c9d10c25b1c3f7a9624a83836e1c0b8b4e416f28",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.196",
+      "workstationRuntime": "1.0.224"
+    },
+    {
+      "kind": "nest",
+      "revision": "e13461c7714a3f5aab473e7456db012a726da59b",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.197",
+      "workstationRuntime": "1.0.225"
+    },
+    {
+      "kind": "nest",
+      "revision": "b1b488ccf5c2f619189402f903b2157720235527",
+      "snapshot": "f0390fb84572cccb433c1ad47b55ec1c1111006351882aa47dce795a04751fe0",
+      "version": "0.2.198",
+      "workstationRuntime": "1.0.226"
+    },
+    {
+      "kind": "nest",
+      "revision": "ecf195b59a4cf976b58eac65f7144e1ae1081968",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.199",
+      "workstationRuntime": "1.0.227"
+    },
+    {
+      "kind": "nest",
+      "revision": "eb3320eed88977d1c21b9d4065da7b61aa28daa0",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.200",
+      "workstationRuntime": "1.0.228"
+    },
+    {
+      "kind": "nest",
+      "revision": "54b4f687ef3783ef3ba7602c0aa19f61e696dccc",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.201",
+      "workstationRuntime": "1.0.229"
+    },
+    {
+      "kind": "nest",
+      "revision": "4127cecd01da026be3a748e455a3c1558d57e1a2",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.202",
+      "workstationRuntime": "1.0.230"
+    },
+    {
+      "kind": "nest",
+      "revision": "4127cecd01da026be3a748e455a3c1558d57e1a2",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.203",
+      "workstationRuntime": "1.0.230"
+    },
+    {
+      "kind": "nest",
+      "revision": "402a80d9e64d0a73f5ec6d99abd0802c97933744",
+      "snapshot": "115fb09c1f01451aec186c104c1d5edc25530ca6c3c69a732c7c6279178ef3ce",
+      "version": "0.2.203-dev.1",
+      "workstationRuntime": "1.0.230"
+    },
+    {
+      "kind": "nest",
+      "revision": "eaea3a6e185ea4a27648edaacbb445d6fc25b377",
+      "snapshot": "ff549a0f1a951ebc91f2b2ca0af6ce4839b8209759aa062aff5ec5e3b4151e3a",
+      "version": "0.2.204",
+      "workstationRuntime": "1.0.231"
+    },
+    {
+      "kind": "nest",
+      "revision": "e559dd0ec9fdc51ae361703d3e368b85563b7f9a",
+      "snapshot": "c6536f66fc1680295ffedb464673e644f11e7dedc021d9b239a9cda581f34489",
+      "version": "0.2.205",
+      "workstationRuntime": "1.0.232"
+    },
+    {
+      "kind": "nest",
+      "revision": "2f6a2937e6235b0cd103b77f50e5d5296ab3a97d",
+      "snapshot": "7317244f8a29ddcc09b1f9c79b447115a4bcb376d72f29a8863372d53ffe6f98",
+      "version": "0.2.206-dev.1",
+      "workstationRuntime": "1.0.233"
+    },
+    {
+      "kind": "nest",
+      "revision": "9fb3aeb40857933f921bb21a29b3f5ffd5f9ea76",
+      "snapshot": "2d3a3781bc67d23ff784194900fa5658425c6a59a374f2bfc9653b88af133ca6",
+      "version": "0.2.207-dev.1",
+      "workstationRuntime": "1.0.234"
+    },
+    {
+      "kind": "nest",
+      "revision": "5b0b1745ce99f21414243372d7463cf3bab99c67",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.2.208-dev.1",
+      "workstationRuntime": "1.0.235"
+    },
+    {
+      "kind": "nest",
+      "revision": "7ae8b4808fe154083626184a6781f87b95c61390",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.2.209-dev.1",
+      "workstationRuntime": "1.0.236"
+    },
+    {
+      "kind": "nest",
+      "revision": "6ad07de046d357828c4862dba8f07ce7a6d0fd1c",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.2.210-dev.1",
+      "workstationRuntime": "1.0.237"
+    },
+    {
+      "kind": "nest",
+      "revision": "9fb3aeb40857933f921bb21a29b3f5ffd5f9ea76",
+      "snapshot": "2d3a3781bc67d23ff784194900fa5658425c6a59a374f2bfc9653b88af133ca6",
+      "version": "0.2.211",
+      "workstationRuntime": "1.0.238"
+    },
+    {
+      "kind": "nest",
+      "revision": "30d5240c2eaabb95db158584f2530cd51ee652c7",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.2.212",
+      "workstationRuntime": "1.0.239"
+    },
+    {
+      "kind": "nest",
+      "revision": "30d5240c2eaabb95db158584f2530cd51ee652c7",
+      "snapshot": "c03a0a2679310f831299a777d3bc162696a69b90d390771eb6bd211be7536460",
+      "version": "0.2.213",
+      "workstationRuntime": "1.0.239"
+    },
+    {
+      "kind": "nest",
+      "revision": "e7cc46906c15f40fc74b417fc597f7b6e5eeba49",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.2.214-dev.1",
+      "workstationRuntime": "1.0.240"
+    },
+    {
+      "kind": "nest",
+      "revision": "e7cc46906c15f40fc74b417fc597f7b6e5eeba49",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.2.215",
+      "workstationRuntime": "1.0.240"
+    },
+    {
+      "kind": "nest",
+      "revision": "e7cc46906c15f40fc74b417fc597f7b6e5eeba49",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.2.215-dev.1",
+      "workstationRuntime": "1.0.240"
+    },
+    {
+      "kind": "nest",
+      "revision": "7854ab8e273ab1e552471e0059175c23734e93c2",
+      "snapshot": "27be72a5eaca6bc1cfd3d8f62c01b41bdbfa4a456eb0d59fd5e49ccca7088e6c",
+      "version": "0.2.216",
+      "workstationRuntime": "1.0.241"
+    },
+    {
+      "kind": "nest",
+      "revision": "605965917825f6ace8b79c1e92f7e2450d58b2d0",
+      "snapshot": "7f2d9de8e15973251e1a65976e26b4a496f7e1cd8eb53c6528a4e17fc07d37e1",
+      "version": "0.2.217",
+      "workstationRuntime": "1.0.242"
+    },
+    {
+      "kind": "nest",
+      "revision": "0c5c21a049598e317a3f7914a6f7d47bedaf4078",
+      "snapshot": "1d82069eaec99c7a0067e5f9ffae2d19532916083c495b4241bafa7cccbfee56",
+      "version": "0.2.218",
+      "workstationRuntime": "1.0.243"
+    },
+    {
+      "kind": "nest",
+      "revision": "ebf8032959a471c74f031365d096a7e4f3c98119",
+      "snapshot": "1d82069eaec99c7a0067e5f9ffae2d19532916083c495b4241bafa7cccbfee56",
+      "version": "0.2.219-dev.1",
+      "workstationRuntime": "1.0.243"
+    },
+    {
+      "kind": "nest",
+      "revision": "b3302a70481a3bf4238a6cb45ea81b46a7fe8a46",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.220",
+      "workstationRuntime": "1.0.244"
+    },
+    {
+      "kind": "nest",
+      "revision": "373c0ac9bd0ce888520f048b3edef1cd74343727",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.221",
+      "workstationRuntime": "1.0.245"
+    },
+    {
+      "kind": "nest",
+      "revision": "c891668c685afafdb50a7ca84aee0e7798204dc9",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.222",
+      "workstationRuntime": "1.0.246"
+    },
+    {
+      "kind": "nest",
+      "revision": "f387c0d3520ef1728cdb12f6cbad10d0206c150f",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.223-dev.1",
+      "workstationRuntime": "1.0.247"
+    },
+    {
+      "kind": "nest",
+      "revision": "21b23639c41843d3eb73577a3cc2516e149ea960",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.224",
+      "workstationRuntime": "1.0.248"
+    },
+    {
+      "kind": "nest",
+      "revision": "21b23639c41843d3eb73577a3cc2516e149ea960",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.224-dev.1",
+      "workstationRuntime": "1.0.248"
+    },
+    {
+      "kind": "nest",
+      "revision": "bb7e045da707c3ff745165f19c38e6e83460d22c",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.225",
+      "workstationRuntime": "1.0.249"
+    },
+    {
+      "kind": "nest",
+      "revision": "ad28a9b8eb5594a3745a9077b9ea4abb9e14c5b2",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.225-dev.1",
+      "workstationRuntime": "1.0.249"
+    },
+    {
+      "kind": "nest",
+      "revision": "a8060a7cb4e70fdd72a5651a849dc083c7d9e67a",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.226",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "nest",
+      "revision": "0d9e1523374cd0dce23e7e81950f49a9fb7681af",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.226-dev.1",
+      "workstationRuntime": "1.0.250"
+    },
+    {
+      "kind": "nest",
+      "revision": "af9ff7da1b7ad2180be1eceaf74fc1ac3e247584",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.25",
+      "workstationRuntime": "1.0.70"
+    },
+    {
+      "kind": "nest",
+      "revision": "af9ff7da1b7ad2180be1eceaf74fc1ac3e247584",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.26",
+      "workstationRuntime": "1.0.70"
+    },
+    {
+      "kind": "nest",
+      "revision": "fe9e779675c5a79227cd8d61ac38181d8944d189",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.29",
+      "workstationRuntime": "1.0.74"
+    },
+    {
+      "kind": "nest",
+      "revision": "76354f491b4c8a7eb9639970d2591f3200da6625",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.31",
+      "workstationRuntime": "1.0.75"
+    },
+    {
+      "kind": "nest",
+      "revision": "debc437df8eb3afe455420d41fcbe92a1ff52bdc",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.34",
+      "workstationRuntime": "1.0.76"
+    },
+    {
+      "kind": "nest",
+      "revision": "2e8bdf4c51380b55cbb18dcc6a4e093d4d98b34e",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.36",
+      "workstationRuntime": "1.0.77"
+    },
+    {
+      "kind": "nest",
+      "revision": "310bbb9a734c04a32f66f84bc2b1e58e05343d2b",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.37",
+      "workstationRuntime": "1.0.78"
+    },
+    {
+      "kind": "nest",
+      "revision": "9bc0d5862bc1a96b95525788d4a94411d630cb76",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.4",
+      "workstationRuntime": "1.0.67"
+    },
+    {
+      "kind": "nest",
+      "revision": "1d31266688c6bd65cfa73312743f15a07cbfac15",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.40",
+      "workstationRuntime": "1.0.82"
+    },
+    {
+      "kind": "nest",
+      "revision": "a814495d45db3e0de292e91ec6beadd684bb0674",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.41",
+      "workstationRuntime": "1.0.84"
+    },
+    {
+      "kind": "nest",
+      "revision": "92999fa2a43880c4db027072fd5c85aabdab7d1c",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.2.43",
+      "workstationRuntime": "1.0.86"
+    },
+    {
+      "kind": "nest",
+      "revision": "4735edd1e945b4b450283acc8bf829718612cf88",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.2.45",
+      "workstationRuntime": "1.0.87"
+    },
+    {
+      "kind": "nest",
+      "revision": "3d1f9e4b2aa248aca1f5fab60a3632bc3d28c6d7",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.2.46",
+      "workstationRuntime": "1.0.88"
+    },
+    {
+      "kind": "nest",
+      "revision": "732fef23fd536934a876a772b3fd7a63ef464d9f",
+      "snapshot": "8055d20991eac062d14c77d9cbff5697837c0f877a247036e09a7150a001b7d7",
+      "version": "0.2.49",
+      "workstationRuntime": "1.0.89"
+    },
+    {
+      "kind": "nest",
+      "revision": "9bc0d5862bc1a96b95525788d4a94411d630cb76",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.5",
+      "workstationRuntime": "1.0.67"
+    },
+    {
+      "kind": "nest",
+      "revision": "29adfccc4b22f20490a6d27ece20e52159c275bb",
+      "snapshot": "fe0e74cc43f04dfb86857f3ccdc1d689a7c699d3b443ade77bb864e7ca88f53f",
+      "version": "0.2.52",
+      "workstationRuntime": "1.0.103"
+    },
+    {
+      "kind": "nest",
+      "revision": "4c16eb204ef8447bae31f678fde25e5076387783",
+      "snapshot": "aac81e41c83cc14aafe3292a7d7154a9ad4ab2a839fc25cca577f06559546713",
+      "version": "0.2.57",
+      "workstationRuntime": "1.0.108"
+    },
+    {
+      "kind": "nest",
+      "revision": "bb09a13a870f43b35787ed26d56530efee54d381",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.61",
+      "workstationRuntime": "1.0.110"
+    },
+    {
+      "kind": "nest",
+      "revision": "a5a78e345d417745199ced380d550d8fa9a94d7c",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.62",
+      "workstationRuntime": "1.0.111"
+    },
+    {
+      "kind": "nest",
+      "revision": "f624d16ef7178e10de051a96e1acaad48eff554d",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.63",
+      "workstationRuntime": "1.0.112"
+    },
+    {
+      "kind": "nest",
+      "revision": "62e655242d2dd47b9e5df6090b04186126a12335",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.65",
+      "workstationRuntime": "1.0.113"
+    },
+    {
+      "kind": "nest",
+      "revision": "62e655242d2dd47b9e5df6090b04186126a12335",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.66",
+      "workstationRuntime": "1.0.113"
+    },
+    {
+      "kind": "nest",
+      "revision": "16581044e65ec845bd8aa3f7238c8cb6e249b6ee",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.68",
+      "workstationRuntime": "1.0.115"
+    },
+    {
+      "kind": "nest",
+      "revision": "e7dda8cbf93e0e806ecbecb80b93365381948146",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.70",
+      "workstationRuntime": "1.0.116"
+    },
+    {
+      "kind": "nest",
+      "revision": "9fdb326f3444afd28190cdcacadbc52357e35787",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.73",
+      "workstationRuntime": "1.0.122"
+    },
+    {
+      "kind": "nest",
+      "revision": "7da7628834d9548c3120c16e6eda677fefa68dbe",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.78",
+      "workstationRuntime": "1.0.123"
+    },
+    {
+      "kind": "nest",
+      "revision": "3875f0760ea7cedbc3a46e1a6362a68ebba73f51",
+      "snapshot": "9adacd48b858b6bb2df4d680f8bcaca4a2a255fe1537150b2d7b047cc9530058",
+      "version": "0.2.80",
+      "workstationRuntime": "1.0.124"
+    },
+    {
+      "kind": "nest",
+      "revision": "ec2951c5d92c4db68db5e518417465efd1cd7815",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.2.81",
+      "workstationRuntime": "1.0.125"
+    },
+    {
+      "kind": "nest",
+      "revision": "a9d6cb32ebc283497e9057ab807e8163c4e2c680",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.2.83",
+      "workstationRuntime": "1.0.127"
+    },
+    {
+      "kind": "nest",
+      "revision": "e13d359d3b699f03abe01d3a51f8ebee78ba4883",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.2.85",
+      "workstationRuntime": "1.0.128"
+    },
+    {
+      "kind": "nest",
+      "revision": "6e2a2d1c7f685ca393b2e495485c7d6d5e224990",
+      "snapshot": "03d3bc16bbb772a1f280184090d1e9aeb42dfc3fa3ece3a2913de3c300dc02cd",
+      "version": "0.2.86",
+      "workstationRuntime": "1.0.129"
+    },
+    {
+      "kind": "nest",
+      "revision": "7af184ea0ff3d1b9a289045e5ff751e2d150cf06",
+      "snapshot": "e4656ee39b3aa2d7f794a5c2462044d1bb84c4d2d269e8fedb7c10ab0b9a00c5",
+      "version": "0.2.87",
+      "workstationRuntime": "1.0.131"
+    },
+    {
+      "kind": "nest",
+      "revision": "47925541b719b71eef95e75f920db1e90f2422e2",
+      "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
+      "version": "0.2.9",
+      "workstationRuntime": "1.0.68"
+    },
+    {
+      "kind": "nest",
+      "revision": "9bde007a17ec645713b2e32235bb2ae73c74d316",
+      "snapshot": "e4656ee39b3aa2d7f794a5c2462044d1bb84c4d2d269e8fedb7c10ab0b9a00c5",
+      "version": "0.2.91",
+      "workstationRuntime": "1.0.132"
+    },
+    {
+      "kind": "nest",
+      "revision": "ccdd4f7dddcee2ade6a2437ce890ca70084c85ac",
+      "snapshot": "a9fc35ed41a8cbb8100736563db7fb011fad00f01d8b118fe5e34782fc1cf3fb",
+      "version": "0.2.96",
+      "workstationRuntime": "1.0.140"
+    },
+    {
+      "kind": "nest",
+      "revision": "70eec7d2a2cc47f079e901a83389251ee0353630",
+      "snapshot": "a9fc35ed41a8cbb8100736563db7fb011fad00f01d8b118fe5e34782fc1cf3fb",
+      "version": "0.2.99",
+      "workstationRuntime": "1.0.142"
+    }
+  ],
+  "schema_version": 1
+}

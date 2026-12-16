@@ -1,0 +1,171 @@
+/* tiaris-exam-dock. Sizes use pt/em so "Large text" (gtk-xft-dpi) scales
+ * them; state is never shown by colour alone (dot, weight, underline). */
+
+window.exam-dock {
+  background-color: #1f2630;
+  color: #f5f7fa;
+}
+
+.dock-bar {
+  background-color: #1f2630;
+  color: #f5f7fa;
+  padding: 0 10px;
+  border-top: 1px solid #3a4452;
+  font-size: 11pt;
+}
+
+.sitting {
+  font-weight: bold;
+  color: #c9d1dc;
+  margin-right: 6px;
+}
+
+.items {
+  padding: 4px 0;
+}
+
+button.item,
+menubutton.a11y-button > button {
+  background-image: none;
+  background-color: #2e3846;
+  color: #f5f7fa;
+  border: 1px solid #4a5666;
+  border-radius: 6px;
+  padding: 4px 12px;
+  min-height: 0;
+  box-shadow: none;
+}
+
+button.item:hover,
+menubutton.a11y-button > button:hover {
+  background-color: #3a4656;
+}
+
+button.item.running {
+  border-bottom: 3px solid #7fb2ff;
+}
+
+button.item.focused {
+  background-color: #dbe7ff;
+  color: #10161f;
+  font-weight: bold;
+  border-color: #dbe7ff;
+  border-bottom: 3px solid #2f6fdb;
+}
+
+button.item .item-dot {
+  font-size: 0.7em;
+  color: #7fb2ff;
+}
+
+button.item.focused .item-dot {
+  color: #2f6fdb;
+}
+
+button.item:disabled {
+  opacity: 0.6;
+}
+
+/* Keyboard focus: a thick ring that does not depend on the theme. */
+button.item:focus-visible,
+menubutton.a11y-button > button:focus-visible,
+.countdown:focus-visible,
+popover.a11y-menu checkbutton:focus-visible {
+  outline: 3px solid #ffd43b;
+  outline-offset: 1px;
+}
+
+.status {
+  color: #c9d1dc;
+}
+
+.status.error {
+  color: #ffb4a8;
+  font-weight: bold;
+}
+
+.countdown {
+  background-color: #2e3846;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.countdown.final,
+.countdown.ended {
+  background-color: #b3261e;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+popover.a11y-menu > contents {
+  padding: 8px;
+}
+
+popover.a11y-menu .menu-heading {
+  font-weight: bold;
+  margin: 2px 6px 6px 6px;
+}
+
+popover.a11y-menu checkbutton {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+popover.a11y-menu .shortcut {
+  opacity: 0.75;
+  font-family: monospace;
+}
+
+/* High contrast: pure black and white, yellow focus, heavier borders. */
+window.exam-dock.high-contrast,
+window.exam-dock.high-contrast .dock-bar {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+window.exam-dock.high-contrast .sitting,
+window.exam-dock.high-contrast .status {
+  color: #ffffff;
+}
+
+window.exam-dock.high-contrast button.item,
+window.exam-dock.high-contrast menubutton.a11y-button > button,
+window.exam-dock.high-contrast .countdown {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+window.exam-dock.high-contrast button.item.running {
+  border-bottom: 4px solid #ffffff;
+}
+
+window.exam-dock.high-contrast button.item.focused {
+  background-color: #ffffff;
+  color: #000000;
+  border-bottom: 4px solid #ffd43b;
+}
+
+window.exam-dock.high-contrast button.item .item-dot {
+  color: inherit;
+}
+
+window.exam-dock.high-contrast .countdown.final,
+window.exam-dock.high-contrast .countdown.ended {
+  background-color: #ffd43b;
+  color: #000000;
+  border: 2px solid #ffffff;
+}
+
+window.exam-dock.high-contrast .status.error {
+  color: #ffd43b;
+}
+
+window.exam-dock.high-contrast popover.a11y-menu > contents {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}

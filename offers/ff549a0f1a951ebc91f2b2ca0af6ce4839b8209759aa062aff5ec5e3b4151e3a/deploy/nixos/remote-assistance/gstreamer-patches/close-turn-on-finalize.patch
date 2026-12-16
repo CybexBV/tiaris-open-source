@@ -1,0 +1,89 @@
+Subject: webrtcnice: release TURN allocations before stopping the ICE thread
+
+Adapt upstream's bounded NiceAgent close (c6fd2c9372c8) and ICE-context
+dispatch (37affe71d7c9) to the 1.26 finalize path used by Tiaris Assist.
+Read Refresh replies on the ICE context after nicesrc has stopped.
+
+diff --git a/gst-libs/gst/webrtc/nice/nice.c b/gst-libs/gst/webrtc/nice/nice.c
+--- a/gst-libs/gst/webrtc/nice/nice.c
++++ b/gst-libs/gst/webrtc/nice/nice.c
+@@ -1639,6 +1639,70 @@
+   }
+ }
+
++/* The elements have stopped, including nicesrc's receive loop. Move the
++ * sockets to the ICE context to process TURN replies without delivering media. */
++struct TurnClose
++{
++  GstWebRTCNice *ice;
++  GAsyncQueue *finished;
++};
++
++static void
++_discard_receive (NiceAgent * agent, guint stream_id, guint component_id,
++    guint len, gchar *buf, gpointer data)
++{
++}
++
++static void
++_turn_closed (GObject * agent, GAsyncResult * result, gpointer data)
++{
++  GAsyncQueue *finished = data;
++
++  g_async_queue_push (finished, GINT_TO_POINTER (1));
++  g_async_queue_unref (finished);
++}
++
++static gboolean
++_start_turn_close (gpointer data)
++{
++  struct TurnClose *close = data;
++  GstWebRTCNicePrivate *priv = close->ice->priv;
++  guint i;
++
++  for (i = 0; i < priv->nice_stream_map->len; i++) {
++    struct NiceStreamItem *item =
++        &g_array_index (priv->nice_stream_map, struct NiceStreamItem, i);
++    nice_agent_attach_recv (priv->nice_agent, item->nice_stream_id, 1,
++        priv->main_context, _discard_receive, NULL);
++  }
++
++  nice_agent_close_async (priv->nice_agent, _turn_closed,
++      g_async_queue_ref (close->finished));
++  return G_SOURCE_REMOVE;
++}
++
++static void
++_close_turn_and_stop_thread (GstWebRTCNice * ice)
++{
++  struct TurnClose close = { ice, g_async_queue_new () };
++  GSource *source = g_idle_source_new ();
++
++  /* Retire sockets between ICE poll waits. Calling close from another
++   * thread could invalidate an outstanding poll snapshot. */
++  g_source_set_priority (source, G_PRIORITY_DEFAULT);
++  g_source_set_callback (source, _start_turn_close, &close, NULL);
++  g_source_attach (source, ice->priv->main_context);
++  if (!g_async_queue_timeout_pop (close.finished, G_USEC_PER_SEC))
++    GST_WARNING_OBJECT (ice, "Timed out closing TURN allocations");
++  g_source_destroy (source);
++  g_source_unref (source);
++
++  /* Keep the stack request alive until the ICE thread leaves its loop, even
++   * if it started dispatching the idle callback just before the deadline. */
++  _stop_thread (ice);
++  g_async_queue_unref (close.finished);
++}
++
+ static void
+ gst_webrtc_nice_finalize (GObject * object)
+ {
+@@ -1646,7 +1710,7 @@
+
+   g_signal_handlers_disconnect_by_data (ice->priv->nice_agent, ice);
+
+-  _stop_thread (ice);
++  _close_turn_and_stop_thread (ice);
+
+   if (ice->priv->on_candidate_notify)
+     ice->priv->on_candidate_notify (ice->priv->on_candidate_data);

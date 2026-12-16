@@ -1,0 +1,24 @@
+--- a/src/libply-splash-core/ply-boot-splash.c
++++ b/src/libply-splash-core/ply-boot-splash.c
+@@ -82,6 +82,7 @@
+ (*get_plugin_interface_function_t) (void);
+ 
+ static void ply_boot_splash_update_progress (ply_boot_splash_t *splash);
++static void on_new_frame (ply_boot_splash_t *splash);
+ static void ply_boot_splash_detach_from_event_loop (ply_boot_splash_t *splash);
+ 
+ ply_boot_splash_t *
+@@ -413,6 +414,13 @@
+                                                                   ply_boot_splash_update_progress, splash);
+                 }
+ 
++                /* A splash freed while shown (plymouth quit --retain-splash)
++                 * still has its frame timer: stop it, or a frame due in the
++                 * same event loop pass flushes the freed display list. */
++                ply_event_loop_stop_watching_for_timeout (splash->loop,
++                                                          (ply_event_loop_timeout_handler_t)
++                                                          on_new_frame, splash);
++
+                 ply_event_loop_stop_watching_for_exit (splash->loop, (ply_event_loop_exit_handler_t)
+                                                        ply_boot_splash_detach_from_event_loop,
+                                                        splash);

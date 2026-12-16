@@ -1,0 +1,599 @@
+{
+  "schema_version": 1,
+  "target_system": "x86_64-linux",
+  "max_git_file_bytes": 99614720,
+  "nixpkgs": {
+    "component": "nixpkgs",
+    "status": "ok",
+    "revision": "74cc63f702f7d60a557e152a57b40fb1fd0f72ac",
+    "pin_release": "26.05",
+    "pin_role": "previous",
+    "nixos_release": "26.05",
+    "url": "https://github.com/NixOS/nixpkgs/archive/74cc63f702f7d60a557e152a57b40fb1fd0f72ac.tar.gz",
+    "homepage": "https://github.com/NixOS/nixpkgs",
+    "pinned_sha256": null,
+    "nar_hash_sri": "sha256-0XnckG4ZhBmAsYa9mLuEIFowBG0fDGPLHduQGsbMS4A=",
+    "nar_hash_nix32": "102brk31m46v3p5n630zdl230ni0hjxrigc6n601k10rds8dqyfi",
+    "spdx_licenses": [
+      "MIT"
+    ],
+    "license_files": [
+      "COPYING",
+      "nixos/COPYING",
+      "pkgs/misc/documentation-highlighter/LICENSE"
+    ],
+    "archive": {
+      "source_kind": "directory-tar-xz",
+      "split": false,
+      "reassembled_filename": "nixpkgs-74cc63f702f7.tar.xz",
+      "reassembled_size_bytes": 37008504,
+      "reassembled_sha256": "57c3e22c5618f0f716207ec19f5b4c22ed6ef648fb1c2e1783bf5881e9dd4d88",
+      "files": [
+        {
+          "filename": "nixpkgs-74cc63f702f7.tar.xz",
+          "size_bytes": 37008504,
+          "sha256": "57c3e22c5618f0f716207ec19f5b4c22ed6ef648fb1c2e1783bf5881e9dd4d88"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "component": "authd",
+      "package_pname": "tiaris-authd-core",
+      "upstream_version": "0.6.4",
+      "derivation_version": "0.6.4",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://github.com/canonical/authd.git"
+      ],
+      "rev": "3be3d20b0fd55dfe1b90a6550f0aec4c024ca7bd",
+      "fetch_submodules": true,
+      "homepage": null,
+      "nix_output_hash": "sha256-ODOHXpqYXc13AIGdfWRatHNm27g6cz7sxd0NoN467a0=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-3.0-only"
+      ],
+      "nixpkgs_licenses": [],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-authd-packages.nix"
+      ],
+      "nixpkgs_local_patches": [],
+      "note": "Fetched with fetchSubmodules = true; includes authd-oidc-brokers and third_party/libhimmelblau.",
+      "status": "ok",
+      "verified_subpaths": [
+        "authd-oidc-brokers",
+        "authd-oidc-brokers/third_party/libhimmelblau"
+      ],
+      "license_files": [
+        "COPYING",
+        "COPYING.LESSER",
+        "authd-oidc-brokers/third_party/libhimmelblau/LICENSE",
+        "debian/copyright"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "authd-0.6.4.tar.xz",
+        "reassembled_size_bytes": 1482016,
+        "reassembled_sha256": "a20e7f2208d899d838a557b438f7976bb0e5eb75bb6291033b04f092659060e1",
+        "files": [
+          {
+            "filename": "authd-0.6.4.tar.xz",
+            "size_bytes": 1482016,
+            "sha256": "a20e7f2208d899d838a557b438f7976bb0e5eb75bb6291033b04f092659060e1"
+          }
+        ]
+      }
+    },
+    {
+      "component": "himmelblau",
+      "package_pname": "tiaris-himmelblau",
+      "upstream_version": "3.1.10",
+      "derivation_version": "3.1.10",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://github.com/himmelblau-idm/himmelblau.git"
+      ],
+      "rev": "5d5bca33c5372d8193ecab60c572111745303fee",
+      "fetch_submodules": true,
+      "homepage": "https://github.com/himmelblau-idm/himmelblau",
+      "nix_output_hash": "sha256-90agkKpNffoA93nzRnp6bzbJYINtN6unuYb8CpVuKi8=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-3.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-3.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-himmelblau-packages.nix"
+      ],
+      "nixpkgs_local_patches": [],
+      "note": "Derived Nix expression adapted from upstream nix/packages/himmelblau.nix.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "LICENSE",
+        "src/common/LICENSE.md",
+        "src/pam/LICENSE"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "himmelblau-3.1.10.tar.xz",
+        "reassembled_size_bytes": 4149576,
+        "reassembled_sha256": "c5ecc594c633705320dead990caf5bd2f43df5f937bc70600c6b2ed481911452",
+        "files": [
+          {
+            "filename": "himmelblau-3.1.10.tar.xz",
+            "size_bytes": 4149576,
+            "sha256": "c5ecc594c633705320dead990caf5bd2f43df5f937bc70600c6b2ed481911452"
+          }
+        ]
+      }
+    },
+    {
+      "component": "ubuntu-gnome-shell",
+      "package_pname": "gnome-shell",
+      "upstream_version": "50.1",
+      "derivation_version": "50.1-tiaris-authd",
+      "upstream_fork": "ubuntu-launchpad",
+      "urls": [
+        "https://git.launchpad.net/ubuntu/+source/gnome-shell"
+      ],
+      "rev": "c4e23580aea94ee5a0c297e60151b0c542cbdba7",
+      "fetch_submodules": true,
+      "homepage": "https://gitlab.gnome.org/GNOME/gnome-shell",
+      "nix_output_hash": "sha256-obHgi2c1mHsXybieMuMDW67TEoNFIpgToHRSvjccVZE=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-authd-packages.nix"
+      ],
+      "nixpkgs_local_patches": [
+        "fix-paths.patch",
+        "shew-gir-path.patch",
+        "wrap-services.patch",
+        "greeter-logo-size.patch"
+      ],
+      "note": "Ubuntu gnome-shell fork carrying Canonical authd GDM login patches.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING",
+        "data/theme/gnome-shell-sass/COPYING",
+        "debian/copyright",
+        "subprojects/extensions-app/COPYING",
+        "subprojects/extensions-tool/COPYING",
+        "subprojects/jasmine-gjs/COPYING",
+        "subprojects/libshew/COPYING"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "ubuntu-gnome-shell-50.1.tar.xz",
+        "reassembled_size_bytes": 2502780,
+        "reassembled_sha256": "037737114baa28d02db4e10e3fa7b0ed448c4b4f1acfd190b4505deb984bd55f",
+        "files": [
+          {
+            "filename": "ubuntu-gnome-shell-50.1.tar.xz",
+            "size_bytes": 2502780,
+            "sha256": "037737114baa28d02db4e10e3fa7b0ed448c4b4f1acfd190b4505deb984bd55f"
+          }
+        ]
+      },
+      "nixpkgs_remote_patches_archive": {
+        "source_kind": "nixpkgs-remote-patches-tar-xz",
+        "patch_count": 1,
+        "split": false,
+        "reassembled_filename": "ubuntu-gnome-shell-50.1-nixpkgs-patches.tar.xz",
+        "reassembled_size_bytes": 1368,
+        "reassembled_sha256": "b0e13cdfa1ba71a977d922503fa9bbc14c51d9d472b2bfea2a96c574b2319070",
+        "files": [
+          {
+            "filename": "ubuntu-gnome-shell-50.1-nixpkgs-patches.tar.xz",
+            "size_bytes": 1368,
+            "sha256": "b0e13cdfa1ba71a977d922503fa9bbc14c51d9d472b2bfea2a96c574b2319070"
+          }
+        ]
+      }
+    },
+    {
+      "component": "ubuntu-gnome-desktop",
+      "package_pname": "gnome-desktop",
+      "upstream_version": "44.5",
+      "derivation_version": "44.5-tiaris-authd",
+      "upstream_fork": "ubuntu-launchpad",
+      "urls": [
+        "https://git.launchpad.net/ubuntu/+source/gnome-desktop"
+      ],
+      "rev": "38d78261c7c0066c3a35cee7c61c0649bcdfa89c",
+      "fetch_submodules": true,
+      "homepage": "https://gitlab.gnome.org/GNOME/gnome-desktop",
+      "nix_output_hash": "sha256-jRnSQn6B07JPhPNl4VBCviS1+UgdDvzlHDUt3QXNnAM=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-2.0-or-later",
+        "LGPL-2.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later",
+        "LGPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-authd-packages.nix"
+      ],
+      "nixpkgs_local_patches": [
+        "bubblewrap-paths.patch"
+      ],
+      "note": "Ubuntu gnome-desktop fork paired with Ubuntu gnome-shell on GNOME 50.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING",
+        "COPYING.LIB",
+        "debian/copyright"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "ubuntu-gnome-desktop-44.5.tar.xz",
+        "reassembled_size_bytes": 872140,
+        "reassembled_sha256": "60d29a81a5316186a3fe0569b353c07b79c7d58ee7a7372340f17d3d8a67accd",
+        "files": [
+          {
+            "filename": "ubuntu-gnome-desktop-44.5.tar.xz",
+            "size_bytes": 872140,
+            "sha256": "60d29a81a5316186a3fe0569b353c07b79c7d58ee7a7372340f17d3d8a67accd"
+          }
+        ]
+      }
+    },
+    {
+      "component": "gnome-kiosk",
+      "package_pname": "tiaris-exam-kiosk",
+      "upstream_version": "50.1",
+      "derivation_version": "50.1",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://download.gnome.org/sources/gnome-kiosk/50/gnome-kiosk-50.1.tar.xz"
+      ],
+      "rev": null,
+      "fetch_submodules": false,
+      "homepage": "https://gitlab.gnome.org/GNOME/gnome-kiosk",
+      "nix_output_hash": "sha256-hitH2Rky0KcoUczR8a0ytAsRxQZlbymsCSFfxYJbQvM=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "flat",
+      "spdx_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/exam-kiosk/package.nix",
+        "deploy/nixos/exam-kiosk/tiaris-exam-kiosk.c",
+        "deploy/nixos/exam-kiosk/patch-kiosk.py"
+      ],
+      "nixpkgs_local_patches": [],
+      "note": "Upstream GNOME Kiosk release tarball patched with Tiaris Exam v3 hooks.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING"
+      ],
+      "archive": {
+        "source_kind": "flat-file",
+        "split": false,
+        "reassembled_filename": "gnome-kiosk-50.1.tar.xz",
+        "reassembled_size_bytes": 82180,
+        "reassembled_sha256": "862b47d91932d0a72851ccd1f1ad32b40b11c506656f29ac09215fc5825b42f3",
+        "files": [
+          {
+            "filename": "gnome-kiosk-50.1.tar.xz",
+            "size_bytes": 82180,
+            "sha256": "862b47d91932d0a72851ccd1f1ad32b40b11c506656f29ac09215fc5825b42f3"
+          }
+        ]
+      }
+    },
+    {
+      "component": "mutter",
+      "package_pname": "mutter",
+      "upstream_version": "50.2",
+      "derivation_version": "50.2",
+      "upstream_fork": "upstream",
+      "urls": [
+        "mirror://gnome/sources/mutter/50/mutter-50.2.tar.xz"
+      ],
+      "rev": null,
+      "fetch_submodules": false,
+      "homepage": "https://gitlab.gnome.org/GNOME/mutter",
+      "nix_output_hash": "sha256-/ejfinRlAMUfHJJbUeV8PdhwByM771Yweegx9Tv6O1Y=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "flat",
+      "spdx_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/classroom-desktop/overlay.nix",
+        "deploy/nixos/classroom-desktop/mutter-input-filter.h",
+        "deploy/nixos/classroom-desktop/patch-mutter.py"
+      ],
+      "nixpkgs_local_patches": [],
+      "note": "Pinned nixpkgs Mutter patched via Classroom input-filter overlay.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING",
+        "doc/website/LICENSE",
+        "subprojects/gvdb/COPYING"
+      ],
+      "archive": {
+        "source_kind": "flat-file",
+        "split": false,
+        "reassembled_filename": "mutter-50.2.tar.xz",
+        "reassembled_size_bytes": 8456936,
+        "reassembled_sha256": "fde8df8a746500c51f1c925b51e57c3dd87007233bef563079e831f53bfa3b56",
+        "files": [
+          {
+            "filename": "mutter-50.2.tar.xz",
+            "size_bytes": 8456936,
+            "sha256": "fde8df8a746500c51f1c925b51e57c3dd87007233bef563079e831f53bfa3b56"
+          }
+        ]
+      },
+      "nixpkgs_remote_patches_archive": {
+        "source_kind": "nixpkgs-remote-patches-tar-xz",
+        "patch_count": 1,
+        "split": false,
+        "reassembled_filename": "mutter-50.2-nixpkgs-patches.tar.xz",
+        "reassembled_size_bytes": 908,
+        "reassembled_sha256": "68365db55650dbce4676a2a0b82a50d65ba8702c406b71ff8d11a7e5e82dd4a1",
+        "files": [
+          {
+            "filename": "mutter-50.2-nixpkgs-patches.tar.xz",
+            "size_bytes": 908,
+            "sha256": "68365db55650dbce4676a2a0b82a50d65ba8702c406b71ff8d11a7e5e82dd4a1"
+          }
+        ]
+      }
+    },
+    {
+      "component": "plymouth",
+      "package_pname": "plymouth",
+      "upstream_version": "26.134.222",
+      "derivation_version": "26.134.222",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://gitlab.freedesktop.org/api/v4/projects/plymouth%2Fplymouth/repository/archive.tar.gz?sha=refs%2Ftags%2F26.134.222"
+      ],
+      "rev": "refs/tags/26.134.222",
+      "fetch_submodules": false,
+      "homepage": "https://www.freedesktop.org/wiki/Software/Plymouth/",
+      "nix_output_hash": "sha256-TarN9NLWzYmE9GS/rtaa0w8SVOES86sUMZWbnsgRDHY=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-workstation-runtime.nix",
+        "deploy/nixos/tiaris-boot-splash/plymouth-frame-timer.patch"
+      ],
+      "nixpkgs_local_patches": [
+        "dont-create-broken-symlink.patch",
+        "add-runtime-plugin-path.patch",
+        "fix-paths.patch"
+      ],
+      "note": "Pinned nixpkgs Plymouth patched with plymouth-frame-timer.patch.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "plymouth-26.134.222.tar.xz",
+        "reassembled_size_bytes": 1375264,
+        "reassembled_sha256": "1848cd82e37b3a9c0154b4b8ab1045ac1b28d897daac5047e5ca73c9a22225b2",
+        "files": [
+          {
+            "filename": "plymouth-26.134.222.tar.xz",
+            "size_bytes": 1375264,
+            "sha256": "1848cd82e37b3a9c0154b4b8ab1045ac1b28d897daac5047e5ca73c9a22225b2"
+          }
+        ]
+      }
+    },
+    {
+      "component": "libnice",
+      "package_pname": "libnice",
+      "upstream_version": "0.1.22",
+      "derivation_version": "0.1.22",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://libnice.freedesktop.org/releases/libnice-0.1.22.tar.gz"
+      ],
+      "rev": null,
+      "fetch_submodules": false,
+      "homepage": "https://libnice.freedesktop.org/",
+      "nix_output_hash": "sha256-pfckzwnq5QxBp1FxQdidpKYeyerKMtpKAHP67VQXrX4=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "flat",
+      "spdx_licenses": [
+        "LGPL-2.1-or-later",
+        "MPL-1.1"
+      ],
+      "nixpkgs_licenses": [
+        "LGPL-2.1",
+        "MPL-1.1"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/remote-assistance/gstreamer.nix",
+        "deploy/nixos/remote-assistance/gstreamer-patches/libnice-response-pair.patch"
+      ],
+      "nixpkgs_local_patches": [
+        "gupnp-igd-bump.patch",
+        "libnice-response-pair.patch"
+      ],
+      "note": "Pinned nixpkgs libnice patched with libnice-response-pair.patch.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING",
+        "COPYING.LGPL",
+        "COPYING.MPL"
+      ],
+      "archive": {
+        "source_kind": "flat-file",
+        "split": false,
+        "reassembled_filename": "libnice-0.1.22.tar.gz",
+        "reassembled_size_bytes": 460696,
+        "reassembled_sha256": "a5f724cf09eae50c41a7517141d89da4a61ec9eaca32da4a0073faed5417ad7e",
+        "files": [
+          {
+            "filename": "libnice-0.1.22.tar.gz",
+            "size_bytes": 460696,
+            "sha256": "a5f724cf09eae50c41a7517141d89da4a61ec9eaca32da4a0073faed5417ad7e"
+          }
+        ]
+      }
+    },
+    {
+      "component": "gst-plugins-bad",
+      "package_pname": "gst-plugins-bad",
+      "upstream_version": "1.26.11",
+      "derivation_version": "1.26.11",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.26.11.tar.xz"
+      ],
+      "rev": null,
+      "fetch_submodules": false,
+      "homepage": "https://gstreamer.freedesktop.org",
+      "nix_output_hash": "sha256-EQ+4J5Xw5Wmx4nsSq5aZ01x3YuH/TblTNdasjRRCrz0=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "flat",
+      "spdx_licenses": [
+        "LGPL-2.1-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/remote-assistance/gstreamer.nix",
+        "deploy/nixos/remote-assistance/gstreamer-patches/"
+      ],
+      "nixpkgs_local_patches": [
+        "fix-paths.patch",
+        "12052.patch",
+        "12053.patch",
+        "close-turn-on-finalize.patch"
+      ],
+      "note": "Pinned nixpkgs gst-plugins-bad patched with release-specific WebRTC TURN/security patches.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "COPYING",
+        "docs/random/LICENSE",
+        "ext/sctp/usrsctp/LICENSE.md",
+        "sys/directshow/strmbase/LICENSE",
+        "sys/dwrite/libcaption/LICENSE.txt"
+      ],
+      "archive": {
+        "source_kind": "flat-file",
+        "split": false,
+        "reassembled_filename": "gst-plugins-bad-1.26.11.tar.xz",
+        "reassembled_size_bytes": 7798064,
+        "reassembled_sha256": "110fb82795f0e569b1e27b12ab9699d35c7762e1ff4db95335d6ac8d1442af3d",
+        "files": [
+          {
+            "filename": "gst-plugins-bad-1.26.11.tar.xz",
+            "size_bytes": 7798064,
+            "sha256": "110fb82795f0e569b1e27b12ab9699d35c7762e1ff4db95335d6ac8d1442af3d"
+          }
+        ]
+      }
+    },
+    {
+      "component": "avahi",
+      "package_pname": "avahi",
+      "upstream_version": "0.8",
+      "derivation_version": "0.8",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://github.com/lathiat/avahi/releases/download/v0.8/avahi-0.8.tar.gz"
+      ],
+      "rev": null,
+      "fetch_submodules": false,
+      "homepage": "http://avahi.org",
+      "nix_output_hash": "1npdixwxxn3s9q1f365x9n9rc5xgfz39hxf23faqvlrklgbhj0q6",
+      "nix_output_hash_algo": "sha256",
+      "nix_output_hash_mode": "flat",
+      "spdx_licenses": [
+        "LGPL-2.1-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "LGPL-2.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-blueprints.nix"
+      ],
+      "nixpkgs_local_patches": [],
+      "note": "Pinned nixpkgs Avahi patched with avahiPidOwnerPatch in Blueprint desktop modules.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "archive": {
+        "source_kind": "flat-file",
+        "split": false,
+        "reassembled_filename": "avahi-0.8.tar.gz",
+        "reassembled_size_bytes": 1591458,
+        "reassembled_sha256": "060309d7a333d38d951bc27598c677af1796934dbd98e1024e7ad8de798fedda",
+        "files": [
+          {
+            "filename": "avahi-0.8.tar.gz",
+            "size_bytes": 1591458,
+            "sha256": "060309d7a333d38d951bc27598c677af1796934dbd98e1024e7ad8de798fedda"
+          }
+        ]
+      },
+      "nixpkgs_remote_patches_archive": {
+        "source_kind": "nixpkgs-remote-patches-tar-xz",
+        "patch_count": 20,
+        "split": false,
+        "reassembled_filename": "avahi-0.8-nixpkgs-patches.tar.xz",
+        "reassembled_size_bytes": 9596,
+        "reassembled_sha256": "6bb4b20e59ac41b0ed47ebd38c9f3438facf0441eeb2e88627bccf565b939a6b",
+        "files": [
+          {
+            "filename": "avahi-0.8-nixpkgs-patches.tar.xz",
+            "size_bytes": 9596,
+            "sha256": "6bb4b20e59ac41b0ed47ebd38c9f3438facf0441eeb2e88627bccf565b939a6b"
+          }
+        ]
+      }
+    }
+  ]
+}

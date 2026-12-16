@@ -1,0 +1,449 @@
+/* tiaris-exam-dock. The bar is tight: at 1280 px it holds the sitting name,
+ * five items, the countdown, Accessibility and Help (the VM session's
+ * sitting; dock-test smoke `vm_session_items_fit`). Sizes use pt/em so "Large text" (gtk-xft-dpi) scales
+ * them; state is never shown by colour alone (dot, weight, underline). */
+
+window.exam-dock {
+  background-color: #1f2630;
+  color: #f5f7fa;
+}
+
+.dock-bar {
+  background-color: #1f2630;
+  color: #f5f7fa;
+  padding: 0 6px;
+  border-top: 1px solid #3a4452;
+  font-size: 11pt;
+}
+
+.sitting {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #c9d1dc;
+  margin-right: 2px;
+}
+
+.items {
+  padding: 4px 0;
+}
+
+button.item,
+button.handin,
+button.help-button,
+menubutton.a11y-button > button {
+  background-image: none;
+  background-color: #2e3846;
+  color: #f5f7fa;
+  border: 1px solid #4a5666;
+  border-radius: 6px;
+  padding: 4px 6px;
+  min-height: 0;
+  box-shadow: none;
+}
+
+button.item:hover,
+button.handin:hover,
+button.help-button:hover,
+menubutton.a11y-button > button:hover {
+  background-color: #3a4656;
+}
+
+button.item.running {
+  border-bottom: 3px solid #7fb2ff;
+}
+
+button.item.focused {
+  background-color: #dbe7ff;
+  color: #10161f;
+  font-weight: bold;
+  border-color: #dbe7ff;
+  border-bottom: 3px solid #2f6fdb;
+}
+
+button.item .item-dot {
+  font-size: 0.7em;
+  color: #7fb2ff;
+}
+
+/* Icons are drawn in the text colour and sized in em, so they follow high
+ * contrast and large text. */
+button.item dockicon {
+  min-width: 1.2em;
+  min-height: 1.2em;
+}
+
+button.item.focused .item-dot {
+  color: #2f6fdb;
+}
+
+/* The Web Browser menu button: an item (running underline, in-front
+ * highlight) with the menu arrow of Accessibility. */
+menubutton.browser-button.running > button {
+  border-bottom: 3px solid #7fb2ff;
+}
+
+menubutton.browser-button.focused > button {
+  background-color: #dbe7ff;
+  color: #10161f;
+  font-weight: bold;
+  border-color: #dbe7ff;
+  border-bottom: 3px solid #2f6fdb;
+}
+
+menubutton.browser-button .item-dot {
+  font-size: 0.7em;
+  color: #7fb2ff;
+}
+
+menubutton.browser-button.focused .item-dot {
+  color: #2f6fdb;
+}
+
+menubutton.browser-button dockicon,
+popover.browser-menu dockicon {
+  min-width: 1.2em;
+  min-height: 1.2em;
+}
+
+menubutton.browser-button > button:disabled {
+  opacity: 0.55;
+}
+
+/* An app's own icon file, at the size of the drawn icons. */
+image.item-image {
+  -gtk-icon-size: 1.2em;
+}
+
+/* Its menu: one entry per website; the page the browser shows is marked by
+ * a check mark, bold text and a bar, never by colour alone. */
+popover.browser-menu button.browser-entry {
+  background-image: none;
+  background-color: transparent;
+  color: inherit;
+  border: none;
+  border-left: 4px solid transparent;
+  border-radius: 6px;
+  box-shadow: none;
+  padding: 6px 8px 6px 4px;
+  min-height: 0;
+}
+
+popover.browser-menu button.browser-entry:hover {
+  background-color: rgba(127, 178, 255, 0.18);
+}
+
+popover.browser-menu button.browser-entry.current {
+  font-weight: bold;
+  border-left-color: #7fb2ff;
+}
+
+popover.browser-menu button.browser-entry > box {
+  min-width: 14em;
+}
+
+popover.browser-menu .current-mark {
+  font-weight: bold;
+  min-width: 1em;
+}
+
+/* Greyed while the exam service on this computer is out of reach: still
+ * there, with their names, so nothing seems to have vanished. */
+button.item:disabled,
+button.help-button:disabled {
+  opacity: 0.55;
+}
+
+/* Keyboard focus: a thick ring that does not depend on the theme. */
+button.item:focus-visible,
+button.handin:focus-visible,
+button.help-button:focus-visible,
+button.banner-close:focus-visible,
+menubutton.a11y-button > button:focus-visible,
+.countdown:focus-visible,
+popover.a11y-menu checkbutton:focus-visible,
+popover.browser-menu button.browser-entry:focus-visible {
+  outline: 3px solid #ffd43b;
+  outline-offset: 1px;
+}
+
+.status {
+  color: #c9d1dc;
+}
+
+.status.error {
+  color: #ffb4a8;
+  font-weight: bold;
+}
+
+/* Help: a plain button; its state is a word beside it, not a colour. */
+button.help-button {
+  padding: 4px 6px;
+  font-weight: bold;
+  border-color: #7fb2ff;
+}
+
+.help-status {
+  font-weight: bold;
+}
+
+.help-status.undelivered {
+  color: #ffd43b;
+}
+
+.help-status.seen {
+  text-decoration: underline;
+}
+
+/* The problem banner: calm amber, never alarm red; its code in a box. */
+.banner {
+  background-color: #3d3420;
+  border: 1px solid #c9a227;
+  border-radius: 6px;
+  padding: 1px 2px 1px 8px;
+  font-size: 9.5pt;
+}
+
+.banner.server {
+  background-color: #263446;
+  border-color: #7fb2ff;
+}
+
+button.banner-close {
+  background: none;
+  border: none;
+  box-shadow: none;
+  color: inherit;
+  min-height: 0;
+  min-width: 0;
+  padding: 0 4px;
+}
+
+/* The time left is the largest text in the dock; the end time beside it. */
+.countdown {
+  background-color: #2e3846;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-feature-settings: "tnum";
+}
+
+.countdown .countdown-left {
+  font-size: 1.25em;
+  font-weight: bold;
+}
+
+.countdown .countdown-ends {
+  font-size: 0.85em;
+  font-weight: normal;
+}
+
+.countdown.final,
+.countdown.ended {
+  background-color: #b3261e;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+popover.a11y-menu > contents,
+popover.more-menu > contents {
+  padding: 8px;
+}
+
+/* A scrolling menu list clips at its edges: keep room inside it for the
+ * focus ring (3px outline, 1px offset), taken from the popover's padding so
+ * the menu keeps its size. */
+scrolledwindow.menu-list {
+  margin: -5px;
+}
+
+scrolledwindow.menu-list > viewport > box {
+  padding: 5px;
+}
+
+/* The More menu lists the items that did not fit, as full-width buttons. */
+popover.more-menu button.item {
+  margin: 2px 0;
+}
+
+popover.more-menu button.item > box {
+  min-width: 12em;
+}
+
+popover.a11y-menu .menu-heading,
+popover.more-menu .menu-heading {
+  font-weight: bold;
+  margin: 2px 6px 6px 6px;
+}
+
+popover.a11y-menu checkbutton {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+popover.a11y-menu .shortcut {
+  opacity: 0.75;
+  font-family: monospace;
+}
+
+/* The waiting and welcome cards above the dock. */
+.card {
+  background-color: #2a3340;
+  color: #f5f7fa;
+  border: 1px solid #4a5666;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 12px;
+  font-size: 12pt;
+}
+
+.card .card-heading {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.card .card-countdown {
+  font-size: 1.25em;
+  font-weight: bold;
+  color: #7fb2ff;
+  font-feature-settings: "tnum";
+}
+
+.card button.card-dismiss {
+  background-image: none;
+  background-color: #dbe7ff;
+  color: #10161f;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 6px 18px;
+}
+
+.card button.card-dismiss:focus-visible {
+  outline: 3px solid #ffd43b;
+  outline-offset: 1px;
+}
+
+/* High contrast: pure black and white, yellow focus, heavier borders. */
+window.exam-dock.high-contrast,
+window.exam-dock.high-contrast .dock-bar {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+window.exam-dock.high-contrast .sitting,
+window.exam-dock.high-contrast .status {
+  color: #ffffff;
+}
+
+window.exam-dock.high-contrast button.item,
+window.exam-dock.high-contrast button.help-button,
+window.exam-dock.high-contrast .banner,
+window.exam-dock.high-contrast menubutton.a11y-button > button,
+window.exam-dock.high-contrast .countdown {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+window.exam-dock.high-contrast button.item.running {
+  border-bottom: 4px solid #ffffff;
+}
+
+window.exam-dock.high-contrast button.item.focused {
+  background-color: #ffffff;
+  color: #000000;
+  border-bottom: 4px solid #ffd43b;
+}
+
+window.exam-dock.high-contrast button.item .item-dot,
+window.exam-dock.high-contrast menubutton.browser-button .item-dot {
+  color: inherit;
+}
+
+window.exam-dock.high-contrast menubutton.browser-button.running > button {
+  border-bottom: 4px solid #ffffff;
+}
+
+window.exam-dock.high-contrast menubutton.browser-button.focused > button {
+  background-color: #ffffff;
+  color: #000000;
+  border-bottom: 4px solid #ffd43b;
+}
+
+window.exam-dock.high-contrast popover.browser-menu button.browser-entry.current {
+  border-left-color: #ffd43b;
+  text-decoration: underline;
+}
+
+window.exam-dock.high-contrast .countdown.final,
+window.exam-dock.high-contrast .countdown.ended {
+  background-color: #ffd43b;
+  color: #000000;
+  border: 2px solid #ffffff;
+}
+
+window.exam-dock.high-contrast .status.error,
+window.exam-dock.high-contrast .help-status.undelivered {
+  color: #ffd43b;
+}
+
+window.exam-dock.high-contrast popover.a11y-menu > contents,
+window.exam-dock.high-contrast popover.more-menu > contents {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+/* Warnings and end time changes: visible without taking focus. */
+.notice {
+  background-color: #ffd43b;
+  color: #10161f;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-weight: bold;
+}
+
+window.exam-dock.high-contrast .notice {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #ffd43b;
+}
+
+/* The locked end screen after a sitting. */
+window.exam-end {
+  background-color: #1f2630;
+  color: #f5f7fa;
+}
+
+window.exam-end .end-title {
+  font-size: 28pt;
+  font-weight: bold;
+}
+
+window.exam-end .end-body {
+  font-size: 18pt;
+}
+
+/* Hand-in: a plain, bordered action beside the items; the receipt next
+ * to it in the status colour. */
+button.handin {
+  font-weight: bold;
+  border-color: #7fb2ff;
+}
+
+button.handin:disabled {
+  opacity: 0.6;
+}
+
+.handin-receipt {
+  color: #c9d1dc;
+}
+
+window.exam-dock.high-contrast .card {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+window.exam-dock.high-contrast .card .card-countdown {
+  color: #ffd43b;
+}

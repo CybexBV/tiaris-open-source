@@ -1,0 +1,51 @@
+Subject: webrtcnice: read TURN replies while closing in finalize (1.28)
+
+GStreamer 1.28 closes the NiceAgent in finalize with a bounded wait
+(upstream c6fd2c9372c8 and 37affe71d7c9, which close-turn-on-finalize.patch
+adapts to 1.26). nicesrc has stopped by then, so attach a discarding
+receive callback on the ICE context first: TURN Refresh replies are read
+and the deallocation completes instead of running into the timeout.
+
+--- a/gst-libs/gst/webrtc/nice/nice.c
++++ b/gst-libs/gst/webrtc/nice/nice.c
+@@ -1709,6 +1709,29 @@
+   _stop_thread (ice);
+ }
+ 
++/* Tiaris: the elements have stopped, including nicesrc's receive loop. Read
++ * replies on the ICE context so TURN deallocations complete during close. */
++static void
++_discard_receive (NiceAgent * agent, guint stream_id, guint component_id,
++    guint len, gchar * buf, gpointer data)
++{
++}
++
++static gboolean
++_attach_discard_receive (gpointer data)
++{
++  GstWebRTCNice *ice = data;
++  guint i;
++
++  for (i = 0; i < ice->priv->nice_stream_map->len; i++) {
++    struct NiceStreamItem *item =
++        &g_array_index (ice->priv->nice_stream_map, struct NiceStreamItem, i);
++    nice_agent_attach_recv (ice->priv->nice_agent, item->nice_stream_id, 1,
++        ice->priv->main_context, _discard_receive, NULL);
++  }
++  return G_SOURCE_REMOVE;
++}
++
+ static void
+ gst_webrtc_nice_close (GstWebRTCICE * ice, GstPromise * promise)
+ {
+@@ -1790,6 +1813,10 @@
+ 
+   g_signal_handlers_disconnect_by_data (ice->priv->nice_agent, ice);
+ 
++  /* Attach between ICE poll waits, on the ICE thread itself. */
++  if (ice->priv->thread)
++    g_main_context_invoke (ice->priv->main_context, _attach_discard_receive,
++        ice);
+   _close_agent (ice, NULL);
+ 
+   g_clear_object (&ice->priv->resolve_cancellable);

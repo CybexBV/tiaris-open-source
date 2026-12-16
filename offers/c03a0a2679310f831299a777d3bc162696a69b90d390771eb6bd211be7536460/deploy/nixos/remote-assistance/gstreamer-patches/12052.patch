@@ -1,0 +1,32 @@
+From d26710302bb28356da9ff1f3bd67c7ce1bc62702 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Sebastian=20Dr=C3=B6ge?= <sebastian@centricular.com>
+Date: Thu, 25 Jun 2026 11:18:53 +0300
+Subject: [PATCH] webrtcsdp: Fix inverted fingerprint existence logic
+
+Fix provided by Clouditera Security, who also reported this.
+
+Fixes https://gitlab.freedesktop.org/gstreamer/gstreamer/-/work_items/5171
+
+Part-of: <https://gitlab.freedesktop.org/gstreamer/gstreamer/-/merge_requests/12052>
+---
+ ext/webrtc/webrtcsdp.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/ext/webrtc/webrtcsdp.c b/ext/webrtc/webrtcsdp.c
+index e3859c0d153..4a7432a97f4 100644
+--- a/ext/webrtc/webrtcsdp.c
++++ b/ext/webrtc/webrtcsdp.c
+@@ -125,8 +125,8 @@ _check_sdp_crypto (SDPSource source, GstWebRTCSessionDescription * sdp,
+     if (direction == GST_WEBRTC_RTP_TRANSCEIVER_DIRECTION_INACTIVE)
+       continue;
+ 
+-    if (!IS_EMPTY_SDP_ATTRIBUTE (message_fingerprint)
+-        && !IS_EMPTY_SDP_ATTRIBUTE (media_fingerprint)) {
++    if (IS_EMPTY_SDP_ATTRIBUTE (message_fingerprint)
++        && IS_EMPTY_SDP_ATTRIBUTE (media_fingerprint)) {
+       g_set_error (error, GST_WEBRTC_ERROR,
+           GST_WEBRTC_ERROR_FINGERPRINT_FAILURE,
+           "No fingerprint lines in sdp for media %u", i);
+-- 
+GitLab
+
