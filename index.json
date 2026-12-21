@@ -1488,6 +1488,13 @@
     },
     {
       "kind": "nest",
+      "revision": "9bf77bf7142ac844e194c99265d7450c9ad30a65",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.2.227",
+      "workstationRuntime": "1.0.251"
+    },
+    {
+      "kind": "nest",
       "revision": "af9ff7da1b7ad2180be1eceaf74fc1ac3e247584",
       "snapshot": "05b112c5b10227b674be656a17e190a2f730c24bb6a8cc3bf165e74f35357b80",
       "version": "0.2.25",
