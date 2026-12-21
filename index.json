@@ -787,6 +787,14 @@
       "workstationRuntime": "1.0.250"
     },
     {
+      "kind": "manage",
+      "nest": "0.2.227",
+      "revision": "9bf77bf7142ac844e194c99265d7450c9ad30a65",
+      "snapshot": "8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd",
+      "version": "0.1.573",
+      "workstationRuntime": "1.0.251"
+    },
+    {
       "kind": "nest",
       "revision": "25cda060a8af974bf706ece984d3f40193ecf8ce",
       "snapshot": "5fe0648d52df895f13fdbe692a4f3d9c08bdc5f4b2dcca5815131cbf3331ec14",
