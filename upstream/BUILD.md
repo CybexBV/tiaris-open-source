@@ -43,6 +43,7 @@ sha256sum <archive>
 | Component | Upstream Version | Licences (SPDX / nixpkgs) | Upstream Source / Commit | Archive(s) |
 | --- | --- | --- | --- | --- |
 | `authd` | `0.6.4` | `GPL-3.0-only` | https://github.com/canonical/authd.git @ `3be3d20b0fd5` (with submodules) | `authd-0.6.4.tar.xz` (1.41 MiB) |
+| `himmelblau` | `4.0.11` | `GPL-3.0-or-later` | https://github.com/himmelblau-idm/himmelblau.git @ `aee89a7c6270` | `himmelblau-4.0.11.tar.xz` (4.39 MiB) |
 | `himmelblau` | `3.1.10` | `GPL-3.0-or-later` | https://github.com/himmelblau-idm/himmelblau.git @ `5d5bca33c537` | `himmelblau-3.1.10.tar.xz` (3.96 MiB) |
 | `ubuntu-gnome-shell` | `51.0` | `GPL-2.0-or-later` | https://git.launchpad.net/ubuntu/+source/gnome-shell @ `900a4e984662` | `ubuntu-gnome-shell-51.0.tar.xz` (2.46 MiB) |
 | `gnome-desktop` | `51.0` | `GPL-2.0-or-later`, `LGPL-2.0-or-later` | mirror://gnome/sources/gnome-desktop/51/gnome-desktop-51.0.tar.xz | `gnome-desktop-51.0.tar.xz` (0.77 MiB) |
@@ -62,6 +63,7 @@ sha256sum <archive>
 | Component | Upstream Version | Licences (SPDX / nixpkgs) | Upstream Source / Commit | Archive(s) |
 | --- | --- | --- | --- | --- |
 | `authd` | `0.6.4` | `GPL-3.0-only` | https://github.com/canonical/authd.git @ `3be3d20b0fd5` (with submodules) | `authd-0.6.4.tar.xz` (1.41 MiB) |
+| `himmelblau` | `4.0.11` | `GPL-3.0-or-later` | https://github.com/himmelblau-idm/himmelblau.git @ `aee89a7c6270` | `himmelblau-4.0.11.tar.xz` (4.39 MiB) |
 | `himmelblau` | `3.1.10` | `GPL-3.0-or-later` | https://github.com/himmelblau-idm/himmelblau.git @ `5d5bca33c537` | `himmelblau-3.1.10.tar.xz` (3.96 MiB) |
 | `ubuntu-gnome-shell` | `50.1` | `GPL-2.0-or-later` | https://git.launchpad.net/ubuntu/+source/gnome-shell @ `c4e23580aea9` | `ubuntu-gnome-shell-50.1.tar.xz` (2.39 MiB); remote patches: `ubuntu-gnome-shell-50.1-nixpkgs-patches.tar.xz` (1.3 KiB) |
 | `ubuntu-gnome-desktop` | `44.5` | `GPL-2.0-or-later`, `LGPL-2.0-or-later` | https://git.launchpad.net/ubuntu/+source/gnome-desktop @ `38d78261c7c0` | `ubuntu-gnome-desktop-44.5.tar.xz` (0.83 MiB) |

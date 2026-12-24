@@ -7,8 +7,8 @@
       "revision": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
       "nixos_release": "26.11",
       "pin_role": "current",
-      "component_count": 10,
-      "ok_components": 10,
+      "component_count": 11,
+      "ok_components": 11,
       "failed_components": 0,
       "provenance_file": "ddb397fda8b255035d717e1d2b9170f57a8edfc7/PROVENANCE.json",
       "checksums_file": "ddb397fda8b255035d717e1d2b9170f57a8edfc7/SHA256SUMS"
@@ -17,8 +17,8 @@
       "revision": "74cc63f702f7d60a557e152a57b40fb1fd0f72ac",
       "nixos_release": "26.05",
       "pin_role": "previous",
-      "component_count": 10,
-      "ok_components": 10,
+      "component_count": 11,
+      "ok_components": 11,
       "failed_components": 0,
       "provenance_file": "74cc63f702f7d60a557e152a57b40fb1fd0f72ac/PROVENANCE.json",
       "checksums_file": "74cc63f702f7d60a557e152a57b40fb1fd0f72ac/SHA256SUMS"

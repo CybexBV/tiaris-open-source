@@ -9,6 +9,9 @@ These archives cover the package versions in the tables below on the following N
 - NixOS `26.11` (`current`): nixpkgs `ddb397fda8b255035d717e1d2b9170f57a8edfc7`
 - NixOS `26.05` (`previous`): nixpkgs `74cc63f702f7d60a557e152a57b40fb1fd0f72ac`
 
+Releases with Himmelblau 3.1.10 use the [earlier collection](himmelblau-3.1.10/README.md). The
+Himmelblau package file in your version's folder under [offers](../offers/) names its version.
+
 ## 1. Verification
 
 From the `dependencies` directory, check every archive against `SHA256SUMS`.
@@ -26,6 +29,8 @@ sha256sum -c SHA256SUMS
   `SHA256SUMS` to verify the complete archive.
   All three `Cargo.lock` SHA-256 digests and all crate hashes are listed in
   [PROVENANCE.json](PROVENANCE.json).
+- **Crates from git** (`rsa-0.10.0`) have no package hash.
+  PROVENANCE.json names the commit, and the Nix expression pins its content.
 
 ## 2. Package-to-archive mapping
 
@@ -38,15 +43,15 @@ sha256sum -c SHA256SUMS
 
 ### Rust Cargo dependencies (3 `Cargo.lock` files, deduplicated)
 
-Across 3 lockfiles, `336` crates appear more than once. We include each crate
-once in the `957`-crate archive
-`cargo/cargo-vendor-crates.tar.xz` (70.44 MiB).
+Across 3 lockfiles, `232` crates appear more than once. We include each crate
+once in the `1030`-crate archive
+`cargo/cargo-vendor-crates.tar.xz.part00`, `cargo/cargo-vendor-crates.tar.xz.part01` (reassemble to `cargo/cargo-vendor-crates.tar.xz`, 97.78 MiB).
 
 | Package | Upstream | `Cargo.lock` path | `Cargo.lock` SHA-256 | External crates |
 | --- | --- | --- | --- | --- |
 | `tiaris-authd-nss` | authd 0.6.4 | `Cargo.lock` | `f9e691f0b7ec7fc0…` | 181 |
 | `tiaris-libhimmelblau` | authd 0.6.4 (`libhimmelblau 0.8.13`) | `authd-oidc-brokers/third_party/libhimmelblau/Cargo.lock` | `52c2813a3fa78012…` | 522 |
-| `tiaris-himmelblau` | himmelblau 3.1.10 | `Cargo.lock` | `905215d21e44691b…` | 634 |
+| `tiaris-himmelblau` | himmelblau 4.0.11 | `Cargo.lock` | `bf64069f4fe78d48…` | 586 |
 
 ## 3. Licence locations
 
@@ -55,11 +60,11 @@ See [PROVENANCE.json](PROVENANCE.json) for the list of detected files.
 
 - **Go modules:** Indexed under `go_vendors[].modules[].license_files`.
   Vendored module(s) with no standalone licence file (1): `authd-core:github.com/mattn/go-localereader`.
-- **Cargo crates (957 total):** See the licence
+- **Cargo crates (1030 total):** See the licence
   expression in `Cargo.toml` (indexed under `cargo.crates[].license` and `license_files`).
-  910 crates include standalone licence/notice
-  files. For the other 47, consult `Cargo.toml`.
-- **Top Cargo SPDX expressions:** `MIT OR Apache-2.0` (471), `MIT` (176), `Apache-2.0 OR MIT` (81), `MIT/Apache-2.0` (42), `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` (25), `MPL-2.0` (23), `Apache-2.0` (23), `Unicode-3.0` (20).
+  984 crates include standalone licence/notice
+  files. For the other 46, consult `Cargo.toml`.
+- **Top Cargo SPDX expressions:** `MIT OR Apache-2.0` (496), `MIT` (184), `Apache-2.0 OR MIT` (122), `MIT/Apache-2.0` (43), `MPL-2.0` (27), `Apache-2.0` (23), `Unicode-3.0` (20), `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` (13).
 - **Archive contents** exclude Linux ELF binaries and symlinks. The crates retain
   their upstream cross-platform/test files (such as Windows import libraries or test
   fixtures) so `Cargo.lock` and `.cargo-checksum.json` verification stays exact.
@@ -72,7 +77,7 @@ toolchain and native build dependencies installed. These examples use the NixOS 
 
 ```bash
 tar xf upstream/ddb397fda8b255035d717e1d2b9170f57a8edfc7/authd-0.6.4.tar.xz
-tar xf upstream/ddb397fda8b255035d717e1d2b9170f57a8edfc7/himmelblau-3.1.10.tar.xz
+tar xf upstream/ddb397fda8b255035d717e1d2b9170f57a8edfc7/himmelblau-4.0.11.tar.xz
 
 # Go (authd-core)
 tar xf dependencies/go/authd-core-0.6.4-go-vendor.tar.xz
@@ -85,6 +90,7 @@ mv authd-oidc-brokers-0.6.4-go-vendor authd-0.6.4/authd-oidc-brokers/vendor
 (cd authd-0.6.4/authd-oidc-brokers && go list -mod=vendor -tags withgoogle ./cmd/authd-oidc)
 
 # Rust projects share one directory of vendored sources.
+cat dependencies/cargo/cargo-vendor-crates.tar.xz.part* > dependencies/cargo/cargo-vendor-crates.tar.xz
 tar xf dependencies/cargo/cargo-vendor-crates.tar.xz
 export CARGO_VENDOR="$PWD/cargo-vendor-crates"
 cp authd-0.6.4/Cargo.lock authd-0.6.4/nss/Cargo.lock
@@ -93,3 +99,6 @@ cargo metadata --format-version 1 --offline --locked \
   --config 'source.crates-io.replace-with="vendored-sources"' \
   --config "source.vendored-sources.directory=\"$CARGO_VENDOR\""
 ```
+
+Cargo finds a crate from git in the same directory once its configuration has the
+lines of that crate's `.cargo-config`.

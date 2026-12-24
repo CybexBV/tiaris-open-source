@@ -91,6 +91,56 @@
     {
       "component": "himmelblau",
       "package_pname": "tiaris-himmelblau",
+      "upstream_version": "4.0.11",
+      "derivation_version": "4.0.11",
+      "upstream_fork": "upstream",
+      "urls": [
+        "https://github.com/himmelblau-idm/himmelblau.git"
+      ],
+      "rev": "aee89a7c627082bdf3a29ecdf3258fef46d6d430",
+      "fetch_submodules": true,
+      "homepage": "https://github.com/himmelblau-idm/himmelblau",
+      "nix_output_hash": "sha256-4+tET2DESgDRZL21QT1/uF9RQe4N9VQaB2UUoMRPRVg=",
+      "nix_output_hash_algo": null,
+      "nix_output_hash_mode": "recursive",
+      "spdx_licenses": [
+        "GPL-3.0-or-later"
+      ],
+      "nixpkgs_licenses": [
+        "GPL-3.0-or-later"
+      ],
+      "tiaris_expressions": [
+        "deploy/nixos/tiaris-himmelblau-packages.nix"
+      ],
+      "nixpkgs_local_patches": [
+        "himmelblau-fixes.patch"
+      ],
+      "note": "Derived Nix expression adapted from upstream nix/packages/himmelblau.nix.",
+      "status": "ok",
+      "verified_subpaths": [],
+      "license_files": [
+        "LICENSE",
+        "src/common/LICENSE.md",
+        "src/pam/LICENSE"
+      ],
+      "archive": {
+        "source_kind": "directory-tar-xz",
+        "split": false,
+        "reassembled_filename": "himmelblau-4.0.11.tar.xz",
+        "reassembled_size_bytes": 4606620,
+        "reassembled_sha256": "c0cacaa28f6902cc35852282db099cfcea85fe92004c9adc1df1592a4f9e1e08",
+        "files": [
+          {
+            "filename": "himmelblau-4.0.11.tar.xz",
+            "size_bytes": 4606620,
+            "sha256": "c0cacaa28f6902cc35852282db099cfcea85fe92004c9adc1df1592a4f9e1e08"
+          }
+        ]
+      }
+    },
+    {
+      "component": "himmelblau",
+      "package_pname": "tiaris-himmelblau",
       "upstream_version": "3.1.10",
       "derivation_version": "3.1.10",
       "upstream_fork": "upstream",

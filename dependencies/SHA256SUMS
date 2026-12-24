@@ -1,3 +1,4 @@
-f7948784165a2bbc49171f2902178838c6fb0ffd0b0f3086cc6c7c997c7bfeee  cargo/cargo-vendor-crates.tar.xz
+9b6ba03d58b0b16249a697fe2ea4d0747113d7d8d006ba293c978738548d3fba  cargo/cargo-vendor-crates.tar.xz.part00
+bc314e92b35c4efce8b726285303189f55b0f12ffb83db87e17a5c50705bf293  cargo/cargo-vendor-crates.tar.xz.part01
 28b9818e2d34d6255ffa78813f2f10ee4ddbe6a8125df70301279a15ea3ca198  go/authd-core-0.6.4-go-vendor.tar.xz
 4021e34a3bb1f6319a667daa7dc2dd80c3cbac69135e17f0fb3b4ec9a6dac20c  go/authd-oidc-brokers-0.6.4-go-vendor.tar.xz

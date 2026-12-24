@@ -23,7 +23,7 @@ tar xf upstream/ddb397fda8b255035d717e1d2b9170f57a8edfc7/nixpkgs-ddb397fda8b2.ta
 export NIXPKGS="$PWD/nixpkgs-ddb397fda8b2"
 ```
 
-For 26.05 use the archive in the other revision folder and set `NIXPKGS` to the extracted `nixpkgs-74cc63f702f7` folder. Each `PROVENANCE.json` records the source hash, upstream release or commit and licence files. Files ending in `-nixpkgs-patches.tar.xz` contain additional patches fetched by Nixpkgs. Nix applies the patches when it builds the package.
+For 26.05 use the archive in the other revision folder and set `NIXPKGS` to the extracted `nixpkgs-74cc63f702f7` folder. When a component is listed in two versions, the package file in your folder under `offers` names the one it uses. Each `PROVENANCE.json` records the source hash, upstream release or commit and licence files. Files ending in `-nixpkgs-patches.tar.xz` contain additional patches fetched by Nixpkgs. Nix applies the patches when it builds the package.
 
 For authd, its brokers, NSS, libhimmelblau and Himmelblau, see the [Go and Rust dependency sources](dependencies/README.md). The guide lists the matching archives, module versions and checksums. The Nix build can still fetch tools, libraries and other inputs.
 
