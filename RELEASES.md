@@ -117,6 +117,7 @@ We publish source before distributing a release. This list includes preview buil
 
 | Nest | Workstation runtime | Source |
 | --- | --- | --- |
+| 0.2.233 | 1.0.256 | [3fd8d4d17235](offers/3fd8d4d17235fdb1aaf8d2474413c67d361a2b144a2c33a9f480146cb6137b99/) |
 | 0.2.232-dev.1 | 1.0.256 | [3fd8d4d17235](offers/3fd8d4d17235fdb1aaf8d2474413c67d361a2b144a2c33a9f480146cb6137b99/) |
 | 0.2.231-dev.1 | 1.0.255 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
 | 0.2.230-dev.1 | 1.0.254 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
