@@ -117,6 +117,7 @@ We publish source before distributing a release. This list includes preview buil
 
 | Nest | Workstation runtime | Source |
 | --- | --- | --- |
+| 0.2.231-dev.1 | 1.0.255 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
 | 0.2.230-dev.1 | 1.0.254 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
 | 0.2.229 | 1.0.253 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
 | 0.2.228 | 1.0.252 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
@@ -262,6 +263,7 @@ We publish source before distributing a release. This list includes preview buil
 
 | Workstation runtime | Source |
 | --- | --- |
+| 1.0.255 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
 | 1.0.254 | [1e36152e4e8a](offers/1e36152e4e8a72bf3afbe78e3e26cb5e44a325b0ac1528c2ab1bcbb0a8170510/) |
 | 1.0.253 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
 | 1.0.252 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
