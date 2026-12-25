@@ -1,0 +1,7 @@
+{
+  "uuid": "assist-prompt@tiaris.com",
+  "name": "Tiaris Remote Assistance",
+  "description": "Shows requests and the Stop button for Tiaris remote assistance",
+  "shell-version": ["50", "51"],
+  "version": 1
+}
