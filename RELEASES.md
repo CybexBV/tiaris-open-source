@@ -8,6 +8,7 @@ We publish source before distributing a release. This list includes preview buil
 
 | Manage | Nest | Workstation runtime | Source |
 | --- | --- | --- | --- |
+| 0.1.578 | 0.2.233 | 1.0.256 | [3fd8d4d17235](offers/3fd8d4d17235fdb1aaf8d2474413c67d361a2b144a2c33a9f480146cb6137b99/) |
 | 0.1.577 | 0.2.229 | 1.0.253 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
 | 0.1.576 | 0.2.229 | 1.0.253 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
 | 0.1.575 | 0.2.228 | 1.0.252 | [8bb197ea13a3](offers/8bb197ea13a3623f37c38f4a707fe90548aa69b7507571e29717ed331744abbd/) |
